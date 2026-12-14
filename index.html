@@ -14,7 +14,47 @@
 <meta property="og:description" content="Cerita visual berbahasa Indonesia soal dompet, jajan, dan kebiasaan sehari-hari. Ringkas, lengkap dengan tautan sumber resmi.">
 <meta property="og:url" content="https://databyarc.com/">
 <meta property="og:image" content="https://databyarc.com/assets/og-databyarc.jpg">
+<link rel="alternate" type="application/rss+xml" title="Data by Arc RSS" href="https://databyarc.com/rss.xml">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Data by Arc | Hal sepele sehari-hari, dijawab pakai data resmi.">
+<meta name="twitter:description" content="Cerita visual berbahasa Indonesia soal dompet, jajan, dan kebiasaan sehari-hari. Ringkas, lengkap dengan tautan sumber resmi.">
+<meta name="twitter:image" content="https://databyarc.com/assets/og-databyarc.jpg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://databyarc.com/#organization",
+      "name": "Data by Arc",
+      "alternateName": "@databyarc",
+      "url": "https://databyarc.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://databyarc.com/assets/og-databyarc.jpg"
+      },
+      "email": "mailto:hello@databyarc.com",
+      "description": "Cerita visual berbahasa Indonesia soal dompet, jajan, dan kebiasaan sehari-hari berbasis sumber data resmi.",
+      "sameAs": [
+        "https://www.threads.com/@databyarc",
+        "https://www.instagram.com/databyarc/",
+        "https://www.facebook.com/1526385817215158"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://databyarc.com/#website",
+      "name": "Data by Arc",
+      "url": "https://databyarc.com/",
+      "inLanguage": "id",
+      "publisher": {
+        "@id": "https://databyarc.com/#organization"
+      },
+      "description": "Hal sepele sehari-hari, dijawab pakai data resmi. Ringkas, jujur pada sumbernya."
+    }
+  ]
+}
+</script>
 <style>
 @font-face { font-family:'AR'; src:url('assets/fonts/Archivo-var.woff2') format('woff2'); font-weight:100 900; font-display:swap; }
 @font-face { font-family:'AB'; src:url('assets/fonts/ArchivoBlack.ttf') format('truetype'); font-weight:400; font-display:swap; }
@@ -1362,6 +1402,40 @@ img { max-width: 100%; height: auto; }
   font-family: 'PM', monospace;
   font-size: 11.5px;
   color: var(--amb-text);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.work-title-link {
+  color: inherit;
+  text-decoration: none;
+  transition: color 0.15s ease;
+}
+.work-title-link:hover {
+  color: var(--amb-text);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.work-read-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-family: 'AR', sans-serif;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--ink);
+  white-space: nowrap;
+  padding: 4px 8px;
+  border-radius: 8px;
+  background: var(--bg-mist);
+  border: 1px solid var(--border);
+  transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+.work-read-link:hover {
+  background: var(--amb-soft);
+  border-color: var(--amb);
+  color: var(--ink);
 }
 
 .gallery-more {
@@ -2105,9 +2179,9 @@ img { max-width: 100%; height: auto; }
             </div>
           </div>
           <div class="work-body">
-            <h3 class="work-title">Jajan Rp5.000 Scan QRIS: 802 Kali per Detik</h3>
+            <h3 class="work-title"><a class="work-title-link" href="/cerita/qris-vs-tunai/">Jajan Rp5.000 Scan QRIS: 802 Kali per Detik</a></h3>
             <p class="work-meta">6 slide · Carousel · 5 sumber resmi</p>
-            <div class="work-src">Bank Indonesia (Sem I & Okt 2026)</div>
+            <div class="work-src"><span>Bank Indonesia (Sem I &amp; Okt 2026)</span><a class="work-read-link" href="/cerita/qris-vs-tunai/" aria-label="Baca cerita Jajan Rp5.000 Scan QRIS: 802 Kali per Detik"><span>Baca</span><svg class="ico" width="13" height="13" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg></a></div>
           </div>
         </article>
         <article class="work-card" data-kind="reel" data-work-idx="1" data-frame="0">
@@ -2135,9 +2209,9 @@ img { max-width: 100%; height: auto; }
             </div>
           </div>
           <div class="work-body">
-            <h3 class="work-title">Kopi Susu Kedai vs Kopi Sachet</h3>
+            <h3 class="work-title"><a class="work-title-link" href="/cerita/kopi-susu-vs-sachet/">Kopi Susu Kedai vs Kopi Sachet</a></h3>
             <p class="work-meta">60 detik · Reel · 5 sumber resmi</p>
-            <div class="work-src">USDA FAS 2026, Jakpat 2025</div>
+            <div class="work-src"><span>USDA FAS 2026, Jakpat 2025</span><a class="work-read-link" href="/cerita/kopi-susu-vs-sachet/" aria-label="Baca cerita Kopi Susu Kedai vs Kopi Sachet"><span>Baca</span><svg class="ico" width="13" height="13" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg></a></div>
           </div>
         </article>
         <article class="work-card" data-kind="carousel" data-work-idx="2" data-frame="0">
@@ -2161,9 +2235,9 @@ img { max-width: 100%; height: auto; }
             </div>
           </div>
           <div class="work-body">
-            <h3 class="work-title">Mie Instan RI di Papan Atas Konsumsi Dunia</h3>
+            <h3 class="work-title"><a class="work-title-link" href="/cerita/mie-instan-indonesia/">Mie Instan RI di Papan Atas Konsumsi Dunia</a></h3>
             <p class="work-meta">6 slide · Carousel · 6 sumber resmi</p>
-            <div class="work-src">WINA 2025, BPS 2026, Jakpat</div>
+            <div class="work-src"><span>WINA 2025, BPS 2026, Jakpat</span><a class="work-read-link" href="/cerita/mie-instan-indonesia/" aria-label="Baca cerita Mie Instan RI di Papan Atas Konsumsi Dunia"><span>Baca</span><svg class="ico" width="13" height="13" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg></a></div>
           </div>
         </article>
         <article class="work-card" data-kind="reel" data-work-idx="3" data-frame="0">
@@ -2191,9 +2265,9 @@ img { max-width: 100%; height: auto; }
             </div>
           </div>
           <div class="work-body">
-            <h3 class="work-title">Jalanan vs Layar HP: Hilangnya 10+ Jam Sehari</h3>
+            <h3 class="work-title"><a class="work-title-link" href="/cerita/jalanan-vs-layar-hp/">Jalanan vs Layar HP: Hilangnya 10+ Jam Sehari</a></h3>
             <p class="work-meta">60 detik · Reel · 8 sumber resmi</p>
-            <div class="work-src">We Are Social 2025, BPS</div>
+            <div class="work-src"><span>We Are Social 2025, BPS</span><a class="work-read-link" href="/cerita/jalanan-vs-layar-hp/" aria-label="Baca cerita Jalanan vs Layar HP: Hilangnya 10+ Jam Sehari"><span>Baca</span><svg class="ico" width="13" height="13" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg></a></div>
           </div>
         </article>
         <article class="work-card" data-kind="carousel" data-work-idx="4" data-frame="0">
@@ -2204,22 +2278,22 @@ img { max-width: 100%; height: auto; }
             </div>
             <div class="stage-canvas">
               
-            <div class="carousel-deck" data-loop-trigger role="button" tabindex="0" aria-label="Ganti cuplikan slide Peta "Bocor Halus" Pengeluaran Harian RI">
+            <div class="carousel-deck" data-loop-trigger role="button" tabindex="0" aria-label="Ganti cuplikan slide Peta &quot;Bocor Halus&quot; Pengeluaran Harian RI">
               <span class="deck-layer deck-back-2" aria-hidden="true"></span>
               <span class="deck-layer deck-back-1" aria-hidden="true"></span>
               <div class="deck-front">
-                <img class="loop-img is-active" src="assets/gallery/06-1.webp" width="440" height="550" loading="lazy" decoding="async" alt="Peta "Bocor Halus" Pengeluaran Harian RI (Sampul, frame 1 dari 3)"><img class="loop-img" src="assets/gallery/06-2.webp" width="440" height="550" loading="lazy" decoding="async" alt="Peta "Bocor Halus" Pengeluaran Harian RI (Angka kunci, frame 2 dari 3)"><img class="loop-img" src="assets/gallery/06-3.webp" width="440" height="550" loading="lazy" decoding="async" alt="Peta "Bocor Halus" Pengeluaran Harian RI (Penutup, frame 3 dari 3)">
+                <img class="loop-img is-active" src="assets/gallery/06-1.webp" width="440" height="550" loading="lazy" decoding="async" alt="Peta &quot;Bocor Halus&quot; Pengeluaran Harian RI (Sampul, frame 1 dari 3)"><img class="loop-img" src="assets/gallery/06-2.webp" width="440" height="550" loading="lazy" decoding="async" alt="Peta &quot;Bocor Halus&quot; Pengeluaran Harian RI (Angka kunci, frame 2 dari 3)"><img class="loop-img" src="assets/gallery/06-3.webp" width="440" height="550" loading="lazy" decoding="async" alt="Peta &quot;Bocor Halus&quot; Pengeluaran Harian RI (Penutup, frame 3 dari 3)">
               </div>
             </div>
             </div>
-            <div class="stage-controls" role="group" aria-label="Pilih cuplikan Peta "Bocor Halus" Pengeluaran Harian RI">
+            <div class="stage-controls" role="group" aria-label="Pilih cuplikan Peta &quot;Bocor Halus&quot; Pengeluaran Harian RI">
               <div class="stage-dots"><button class="stage-dot is-active" type="button" data-frame="0" aria-pressed="true" aria-label="Sampul: frame 1 dari 3"><span>1/3</span></button><button class="stage-dot" type="button" data-frame="1" aria-pressed="false" aria-label="Angka kunci: frame 2 dari 3"><span>2/3</span></button><button class="stage-dot" type="button" data-frame="2" aria-pressed="false" aria-label="Penutup: frame 3 dari 3"><span>3/3</span></button></div>
             </div>
           </div>
           <div class="work-body">
-            <h3 class="work-title">Peta "Bocor Halus" Pengeluaran Harian RI</h3>
-            <p class="work-meta">6 slide · Carousel · 7 sumber resmi</p>
-            <div class="work-src">BPS Susenas & OJK SNLIK 2026</div>
+            <h3 class="work-title"><a class="work-title-link" href="/cerita/bocor-halus-gajian/">Peta &quot;Bocor Halus&quot; Pengeluaran Harian RI</a></h3>
+            <p class="work-meta">6 slide · Carousel · 6 sumber resmi</p>
+            <div class="work-src"><span>BPS Susenas &amp; OJK SNLIK 2026</span><a class="work-read-link" href="/cerita/bocor-halus-gajian/" aria-label="Baca cerita Peta &quot;Bocor Halus&quot; Pengeluaran Harian RI"><span>Baca</span><svg class="ico" width="13" height="13" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg></a></div>
           </div>
         </article>
         <article class="work-card" data-kind="reel" data-work-idx="5" data-frame="0">
@@ -2247,9 +2321,9 @@ img { max-width: 100%; height: auto; }
             </div>
           </div>
           <div class="work-body">
-            <h3 class="work-title">Gas ke Luar Kota vs Staycation Akhir Tahun</h3>
+            <h3 class="work-title"><a class="work-title-link" href="/cerita/libur-akhir-tahun/">Gas ke Luar Kota vs Staycation Akhir Tahun</a></h3>
             <p class="work-meta">56 detik · Reel · 6 sumber resmi</p>
-            <div class="work-src">BPS Wisnus 2024-2026, Kemenpar</div>
+            <div class="work-src"><span>BPS Wisnus 2024-2026, Kemenpar</span><a class="work-read-link" href="/cerita/libur-akhir-tahun/" aria-label="Baca cerita Gas ke Luar Kota vs Staycation Akhir Tahun"><span>Baca</span><svg class="ico" width="13" height="13" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg></a></div>
           </div>
         </article>
       </div>

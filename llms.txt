@@ -1,0 +1,25 @@
+# Data by Arc
+
+> Media cerita data visual berbahasa Indonesia yang menjawab pertanyaan sehari-hari soal dompet, jajan, pangan, dan kebiasaan masyarakat menggunakan publikasi resmi yang dapat diperiksa ulang.
+
+## Standar Data & Editorial
+- Bahasa: Bahasa Indonesia (netral, ringkas, non-komersial).
+- Kebaruan sumber: seluruh data utama berusia maksimal 2 tahun dan dilengkapi URL persis ke publikasi resmi (BPS, Bank Indonesia, OJK, Kementan, Kemenpar, USDA FAS, WINA, We Are Social, Jakpat).
+- Transparansi hitungan: angka turunan dan simulasi ilustrasi selalu ditandai terpisah dari angka resmi.
+- Korespondensi, usul topik, dan koreksi data: hello@databyarc.com
+
+## Kanal Resmi
+- Situs utama: https://databyarc.com/
+- RSS Feed: https://databyarc.com/rss.xml
+- Sitemap: https://databyarc.com/sitemap.xml
+- Threads: https://www.threads.com/@databyarc
+- Instagram: https://www.instagram.com/databyarc/
+- Facebook Page: https://www.facebook.com/1526385817215158
+
+## Daftar Cerita Data Pilihan
+- [Jajan Rp5.000 Scan QRIS: 802 Kali per Detik](https://databyarc.com/cerita/qris-vs-tunai/): Data resmi Bank Indonesia Semester I hingga Oktober 2026: 12,55 miliar transaksi QRIS (802 kali per detik), rata-rata Rp47.864 per scan, 71,91 juta pengguna, dan aturan MDR 0%. Sumber utama: Bank Indonesia (via ANTARA News) (6 Agu 2026); Bank Indonesia (2026); Bank Indonesia (via CNBC Indonesia) (18 Nov 2026).
+- [Kopi Susu Kedai vs Kopi Sachet](https://databyarc.com/cerita/kopi-susu-vs-sachet/): Survei Jakpat 2025 mencatat 53% publik RI memilih kopi susu instan vs 28% kedai. Namun data USDA FAS Mei 2026 menunjukkan 68% bobot biji kopi domestik (288.600 ton) adalah kopi sangrai. Sumber utama: USDA Foreign Agricultural Service (FAS) (Mei 2026); Jakpat (via GoodStats Data) (12 Jul 2025 (survei Apr 2025)); Jakpat (Apr 2025).
+- [Mie Instan RI di Papan Atas Konsumsi Dunia](https://databyarc.com/cerita/mie-instan-indonesia/): Data resmi WINA 2025 dan BPS 2026: Indonesia pemakan mie instan #2 dunia (14,54 miliar porsi atau 461 bungkus per detik), sementara produksi beras justru naik +13,29% ke 34,69 juta ton. Sumber utama: World Instant Noodles Association (WINA via @Press) (Rilis 6 Agu 2026 (data 2025)); VnExpress International (2026); BPS (via GoodStats Data) (11 Mar 2026).
+- [Jalanan vs Layar HP: Hilangnya 10+ Jam Sehari](https://databyarc.com/cerita/jalanan-vs-layar-hp/): Rata-rata internet RI 7 jam 22 menit/hari (We Are Social 2025) dan 35,5% komuter Jabodetabek menempuh >=1 jam sekali jalan (BPS). Di mana waktu harian kita habis? Sumber utama: DataReportal (We Are Social & Meltwater) (Jan 2025); We Are Social & Meltwater (via Suara.com) (6 Apr 2025); We Are Social (via GoodStats Data) (2024).
+- [Peta "Bocor Halus" Pengeluaran Harian RI](https://databyarc.com/cerita/bocor-halus-gajian/): Susenas BPS Maret 2026 mencatat pengeluaran RI Rp1.657.281/kapita/bulan: 33,60% uang makan habis untuk jajan siap saji, sementara gap inklusi vs literasi SNLIK 2026 mencapai 24,04 poin. Sumber utama: BPS (via CNBC Indonesia) (7 Okt 2026); BPS (via Databoks Katadata) (2026); BPS (via Databoks Katadata) (2026).
+- [Gas ke Luar Kota vs Staycation Akhir Tahun](https://databyarc.com/cerita/libur-akhir-tahun/): Data BPS 2025-2026 menunjukkan rata-rata pengeluaran wisnus Rp2,44 juta per perjalanan. Akomodasi (21,43%) dan makan-minum (19,68%) mencapai 41,11%, atau 2,24x ongkos angkutan. Sumber utama: BPS (via Databoks Katadata) (2025); BPS (via GoodStats Data) (29 Mar 2025); Badan Pusat Statistik (BPS) (Rilis 26 Mar 2025).

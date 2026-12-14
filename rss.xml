@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Data by Arc</title>
+    <link>https://databyarc.com/</link>
+    <atom:link href="https://databyarc.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <description>Hal sepele sehari-hari di Indonesia, dijawab pakai data resmi. Ringkas, netral, dan lengkap dengan tautan sumber resmi.</description>
+    <language>id</language>
+    <lastBuildDate>Mon, 14 Dec 2026 04:30:00 +0000</lastBuildDate>
+    <item>
+      <title>Jajan Rp5.000 Scan QRIS: 802 Kali per Detik</title>
+      <link>https://databyarc.com/cerita/qris-vs-tunai/</link>
+      <guid isPermaLink="true">https://databyarc.com/cerita/qris-vs-tunai/</guid>
+      <pubDate>Mon, 14 Dec 2026 04:00:00 +0000</pubDate>
+      <category>Dompet &amp; QRIS</category>
+      <description>Data resmi Bank Indonesia Semester I hingga Oktober 2026: 12,55 miliar transaksi QRIS (802 kali per detik), rata-rata Rp47.864 per scan, 71,91 juta pengguna, dan aturan MDR 0%.</description>
+    </item>
+    <item>
+      <title>Kopi Susu Kedai vs Kopi Sachet</title>
+      <link>https://databyarc.com/cerita/kopi-susu-vs-sachet/</link>
+      <guid isPermaLink="true">https://databyarc.com/cerita/kopi-susu-vs-sachet/</guid>
+      <pubDate>Mon, 14 Dec 2026 04:05:00 +0000</pubDate>
+      <category>Kopi &amp; Jajan</category>
+      <description>Survei Jakpat 2025 mencatat 53% publik RI memilih kopi susu instan vs 28% kedai. Namun data USDA FAS Mei 2026 menunjukkan 68% bobot biji kopi domestik (288.600 ton) adalah kopi sangrai.</description>
+    </item>
+    <item>
+      <title>Mie Instan RI di Papan Atas Konsumsi Dunia</title>
+      <link>https://databyarc.com/cerita/mie-instan-indonesia/</link>
+      <guid isPermaLink="true">https://databyarc.com/cerita/mie-instan-indonesia/</guid>
+      <pubDate>Mon, 14 Dec 2026 04:10:00 +0000</pubDate>
+      <category>Mie &amp; Pangan</category>
+      <description>Data resmi WINA 2025 dan BPS 2026: Indonesia pemakan mie instan #2 dunia (14,54 miliar porsi atau 461 bungkus per detik), sementara produksi beras justru naik +13,29% ke 34,69 juta ton.</description>
+    </item>
+    <item>
+      <title>Jalanan vs Layar HP: Hilangnya 10+ Jam Sehari</title>
+      <link>https://databyarc.com/cerita/jalanan-vs-layar-hp/</link>
+      <guid isPermaLink="true">https://databyarc.com/cerita/jalanan-vs-layar-hp/</guid>
+      <pubDate>Mon, 14 Dec 2026 04:15:00 +0000</pubDate>
+      <category>Waktu &amp; Mobilitas</category>
+      <description>Rata-rata internet RI 7 jam 22 menit/hari (We Are Social 2025) dan 35,5% komuter Jabodetabek menempuh &gt;=1 jam sekali jalan (BPS). Di mana waktu harian kita habis?</description>
+    </item>
+    <item>
+      <title>Peta &quot;Bocor Halus&quot; Pengeluaran Harian RI</title>
+      <link>https://databyarc.com/cerita/bocor-halus-gajian/</link>
+      <guid isPermaLink="true">https://databyarc.com/cerita/bocor-halus-gajian/</guid>
+      <pubDate>Mon, 14 Dec 2026 04:20:00 +0000</pubDate>
+      <category>Dompet &amp; Gajian</category>
+      <description>Susenas BPS Maret 2026 mencatat pengeluaran RI Rp1.657.281/kapita/bulan: 33,60% uang makan habis untuk jajan siap saji, sementara gap inklusi vs literasi SNLIK 2026 mencapai 24,04 poin.</description>
+    </item>
+    <item>
+      <title>Gas ke Luar Kota vs Staycation Akhir Tahun</title>
+      <link>https://databyarc.com/cerita/libur-akhir-tahun/</link>
+      <guid isPermaLink="true">https://databyarc.com/cerita/libur-akhir-tahun/</guid>
+      <pubDate>Mon, 14 Dec 2026 04:25:00 +0000</pubDate>
+      <category>Liburan &amp; Anggaran</category>
+      <description>Data BPS 2025-2026 menunjukkan rata-rata pengeluaran wisnus Rp2,44 juta per perjalanan. Akomodasi (21,43%) dan makan-minum (19,68%) mencapai 41,11%, atau 2,24x ongkos angkutan.</description>
+    </item>
+  </channel>
+</rss>
