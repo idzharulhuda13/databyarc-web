@@ -1,0 +1,2825 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Data by Arc | Hal sepele sehari-hari, dijawab pakai data resmi.</title>
+<meta name="description" content="Cerita visual berbahasa Indonesia soal dompet, jajan, dan kebiasaan sehari-hari. Ringkas, lengkap dengan tautan sumber resmi, dan 100% non-politik.">
+<link rel="canonical" href="https://databyarc.com/">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<meta name="theme-color" content="#FFFFFF">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Data by Arc">
+<meta property="og:title" content="Data by Arc | Hal sepele sehari-hari, dijawab pakai data resmi.">
+<meta property="og:description" content="Cerita visual berbahasa Indonesia soal dompet, jajan, dan kebiasaan sehari-hari. Ringkas, lengkap dengan tautan sumber resmi, dan 100% non-politik.">
+<meta property="og:url" content="https://databyarc.com/">
+<meta property="og:image" content="https://databyarc.com/assets/og-databyarc.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+@font-face { font-family:'AR'; src:url('assets/fonts/Archivo-var.woff2') format('woff2'); font-weight:100 900; font-display:swap; }
+@font-face { font-family:'AB'; src:url('assets/fonts/ArchivoBlack.ttf') format('truetype'); font-weight:400; font-display:swap; }
+@font-face { font-family:'PM'; src:url('assets/fonts/IBMPlexMono-400.woff2') format('woff2'); font-weight:400; font-display:swap; }
+@font-face { font-family:'PM'; src:url('assets/fonts/IBMPlexMono-500.woff2') format('woff2'); font-weight:500; font-display:swap; }
+
+:root {
+  --bg: #FFFFFF;
+  --bg-mist: #F4F7FA;
+  --bg-cream: #FAF7F0;
+  --ink: #10161F;
+  --ink-soft: #4A576B;
+  --ink-mute: #6B778C;
+  --border: #E5E9F0;
+  --border-strong: #D4DCE7;
+  --amb: #F2B33D;
+  --amb-deep: #C58612;
+  --amb-text: #9E6504;
+  --amb-soft: #FFF4DC;
+  --cor: #FF6B57;
+  --cor-text: #C9422E;
+  --cor-soft: #FFEAE6;
+  --surf-dark: #182230;
+  --line-dark: #2A3646;
+  --cream: #F3EDE2;
+  --mu-dark: #9AA6B5;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+section[id], div[id] { scroll-margin-top: 76px; }
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: 'AR', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 16px;
+  line-height: 1.62;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+a { color: inherit; text-decoration: none; }
+button { font-family: inherit; }
+img { max-width: 100%; height: auto; }
+.ico { display: inline-block; vertical-align: middle; flex: none; }
+
+.wrap {
+  width: 100%;
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* =========================================================
+   TOPBAR (Minimalis & lega bergaya Navraa)
+   ========================================================= */
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  background: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--border);
+}
+.topbar-in {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  height: 68px;
+}
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-family: 'AR', sans-serif;
+  font-weight: 800;
+  font-size: 19px;
+  letter-spacing: -0.006em;
+  word-spacing: 0.14em;
+  color: var(--ink);
+  white-space: nowrap;
+}
+.brand-bars {
+  display: inline-flex;
+  align-items: flex-end;
+  gap: 2.5px;
+  height: 18px;
+  padding-bottom: 1px;
+}
+.brand-bars i {
+  display: block;
+  width: 4.5px;
+  border-radius: 2px;
+  background: var(--ink);
+}
+.brand-bars i:nth-child(1) { height: 7px; }
+.brand-bars i:nth-child(2) { height: 12px; }
+.brand-bars i:nth-child(3) { height: 17px; background: var(--amb); }
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 26px;
+}
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  font-size: 14.5px;
+  font-weight: 600;
+  color: var(--ink-soft);
+}
+.nav-links a {
+  transition: color 0.15s ease;
+}
+.nav-links a:hover {
+  color: var(--ink);
+}
+
+.social-menu {
+  position: relative;
+}
+.social-trigger {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: 10px;
+  padding: 8px 12px;
+  font-size: 14.5px;
+  font-weight: 600;
+  color: var(--ink-soft);
+  cursor: pointer;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+.social-trigger:hover,
+.social-trigger[aria-expanded="true"] {
+  background: var(--bg-mist);
+  color: var(--ink);
+}
+.social-dropdown {
+  position: absolute;
+  right: 0;
+  top: calc(100% + 8px);
+  min-width: 214px;
+  background: #FFFFFF;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  box-shadow: 0 16px 36px rgba(16, 22, 31, 0.10);
+  padding: 8px;
+  display: none;
+  flex-direction: column;
+  gap: 2px;
+}
+.social-dropdown.open {
+  display: flex;
+}
+.social-dropdown a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 12px;
+  border-radius: 9px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--ink);
+  transition: background 0.12s ease;
+}
+.social-dropdown a:hover {
+  background: var(--bg-mist);
+}
+.social-dropdown small {
+  font-family: 'PM', monospace;
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--ink-mute);
+}
+
+/* =========================================================
+   HERO (1 Layar Penuh: 1 Janji Jelas, 1 CTA Utama + Chip)
+   ========================================================= */
+.grain-defs {
+  position: fixed;
+  width: 0;
+  height: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+.grain-surface {
+  position: relative;
+  isolation: isolate;
+}
+.grain-surface > *:not(.grain-layer) {
+  position: relative;
+  z-index: 1;
+}
+.grain-layer {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0.032;
+  mix-blend-mode: multiply;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.hero-sec {
+  background:
+    radial-gradient(64% 58% at 14% 24%, rgba(242, 179, 61, 0.095) 0%, rgba(242, 179, 61, 0) 70%),
+    radial-gradient(54% 54% at 88% 18%, rgba(120, 158, 212, 0.085) 0%, rgba(120, 158, 212, 0) 72%),
+    var(--bg);
+  min-height: calc(100svh - 68px);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.hero-grid {
+  display: grid;
+  grid-template-columns: 0.92fr 1.08fr;
+  gap: 44px;
+  align-items: center;
+  padding: 58px 0 54px;
+  flex: 1;
+}
+.hero-visual {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.mascot-stage {
+  position: relative;
+  width: 100%;
+  max-width: 392px;
+  aspect-ratio: 1.08 / 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.mascot-backdrop {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.hero-cat {
+  position: relative;
+  z-index: 2;
+  width: 65%;
+  max-width: 248px;
+  height: auto;
+  transform: translateY(-4px);
+}
+
+.hero-copy {
+  max-width: 560px;
+}
+.hero-title {
+  font-family: 'AR', sans-serif;
+  font-weight: 800;
+  font-size: clamp(32px, 3.25vw, 42px);
+  line-height: 1.18;
+  letter-spacing: -0.01em;
+  word-spacing: 0.09em;
+  color: var(--ink);
+}
+.hero-title .hl {
+  position: relative;
+  display: inline-block;
+  z-index: 1;
+}
+.hero-title .hl::after {
+  content: "";
+  position: absolute;
+  left: -3px;
+  right: -3px;
+  bottom: 3px;
+  height: 11px;
+  background: rgba(242, 179, 61, 0.44);
+  border-radius: 4px;
+  z-index: -1;
+}
+.hero-dek {
+  margin-top: 18px;
+  font-size: 16.5px;
+  line-height: 1.65;
+  color: var(--ink-soft);
+  max-width: 46ch;
+}
+.hero-actions {
+  margin-top: 28px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+}
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-width: 248px;
+  padding: 15px 28px;
+  border-radius: 14px;
+  background: var(--amb);
+  border: 1px solid #E0A027;
+  border-bottom: 4px solid var(--amb-deep);
+  color: var(--ink);
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 0;
+  word-spacing: 0.05em;
+  cursor: pointer;
+  transition: transform 0.12s ease, filter 0.15s ease;
+}
+.btn-primary:hover {
+  filter: brightness(1.03);
+  transform: translateY(-1px);
+}
+.btn-primary:active {
+  transform: translateY(1px);
+}
+.hero-sublink {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--ink-mute);
+  padding: 4px 2px;
+  transition: color 0.15s ease;
+}
+.hero-sublink:hover {
+  color: var(--ink);
+}
+
+/* Category Chip Strip (Gaya Navraa bottom hero bar) */
+.chip-strip {
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  background: #FFFFFF;
+}
+.chip-list {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+  padding: 16px 0;
+}
+.cat-chip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: transparent;
+  border: 1px solid transparent;
+  font-size: 14.5px;
+  font-weight: 700;
+  word-spacing: 0.04em;
+  color: var(--ink-soft);
+  cursor: pointer;
+  transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+.cat-chip:hover {
+  background: var(--bg-mist);
+  border-color: var(--border);
+  color: var(--ink);
+}
+.chip-badge {
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+}
+.chip-badge.amb { background: var(--amb-soft); color: var(--amb-text); }
+.chip-badge.cor { background: var(--cor-soft); color: var(--cor-text); }
+.chip-badge.mist { background: #E9EFF7; color: #284266; }
+
+/* =========================================================
+   SHARED SECTION STYLING (Editorial Craft: Hairline + Indeks)
+   ========================================================= */
+.band {
+  padding: 84px 0;
+  border-top: 1px solid rgba(16, 22, 31, 0.065);
+}
+.band-mist { background: var(--bg-mist); }
+.band-cream { background: var(--bg-cream); }
+.band-white { background: var(--bg); }
+#prinsip {
+  background:
+    radial-gradient(62% 56% at 50% 0%, rgba(242, 179, 61, 0.07) 0%, rgba(242, 179, 61, 0) 72%),
+    radial-gradient(48% 50% at 88% 82%, rgba(120, 158, 212, 0.06) 0%, rgba(120, 158, 212, 0) 74%),
+    var(--bg);
+}
+
+.sec-center {
+  text-align: center;
+  max-width: 580px;
+  margin: 0 auto 34px;
+}
+.sec-index {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 12px;
+  font-family: 'PM', monospace;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  color: var(--ink-mute);
+  text-transform: uppercase;
+  font-variant-numeric: tabular-nums;
+}
+.sec-index::before,
+.sec-index::after {
+  content: "";
+  width: 18px;
+  height: 1px;
+  background: rgba(16, 22, 31, 0.16);
+}
+.sec-h2 {
+  font-family: 'AR', sans-serif;
+  font-weight: 800;
+  font-size: clamp(27px, 3.1vw, 37px);
+  line-height: 1.18;
+  letter-spacing: -0.012em;
+  word-spacing: 0.08em;
+  color: var(--ink);
+}
+.sec-h2 .accent-amb { color: var(--amb-text); }
+.sec-h2 .accent-cor { color: var(--cor-text); }
+.sec-p {
+  margin-top: 14px;
+  font-size: 16px;
+  line-height: 1.66;
+  color: var(--ink-soft);
+}
+
+/* =========================================================
+   INTERACTIVE MINI-DEMO (Hal Sepele -> Angka Resmi -> Insight)
+   ========================================================= */
+.demo-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 26px;
+}
+.demo-tab {
+  background: #FFFFFF;
+  border: 1px solid var(--border-strong);
+  border-bottom: 3px solid var(--border-strong);
+  border-radius: 999px;
+  padding: 10px 18px;
+  font-size: 14px;
+  font-weight: 700;
+  word-spacing: 0.04em;
+  color: var(--ink-soft);
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+.demo-tab:hover {
+  color: var(--ink);
+  border-color: var(--ink-mute);
+}
+.demo-tab.active {
+  background: var(--ink);
+  border-color: var(--ink);
+  border-bottom-color: #06090D;
+  color: #FFFFFF;
+}
+
+/* Efek #1 (terinspirasi libraries.dev/beam, MIT, HTML/CSS statis murni):
+   1 garis cahaya amber/biru sangat halus & pelan pada wadah Demo Interaktif saja */
+.demo-beam-shell {
+  position: relative;
+  padding: 1.5px;
+  border-radius: 25.5px;
+  background: rgba(16, 22, 31, 0.09);
+  overflow: hidden;
+  box-shadow: 0 1px 2px rgba(16, 22, 31, 0.04), 0 22px 48px -18px rgba(16, 22, 31, 0.09);
+}
+.demo-beam-shell::before {
+  content: "";
+  position: absolute;
+  inset: -120%;
+  background: conic-gradient(
+    from 0deg,
+    transparent 0deg 294deg,
+    rgba(242, 179, 61, 0.78) 322deg,
+    rgba(86, 134, 214, 0.56) 346deg,
+    transparent 360deg
+  );
+  animation: arcBorderBeam 11s linear infinite;
+  pointer-events: none;
+  will-change: transform;
+}
+@keyframes arcBorderBeam {
+  to { transform: rotate(360deg); }
+}
+
+.demo-card {
+  position: relative;
+  z-index: 1;
+  background: #FFFFFF;
+  border: 1px solid rgba(255, 255, 255, 0.85);
+  border-radius: 24px;
+  overflow: hidden;
+}
+.demo-top {
+  padding: 22px 28px 18px;
+  border-bottom: 1px solid rgba(16, 22, 31, 0.08);
+  background: #FCFDFE;
+}
+.step-pills {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+.step-pill {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 11px 12px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: #FFFFFF;
+  font-size: 13.5px;
+  font-weight: 700;
+  word-spacing: 0.04em;
+  color: var(--ink-mute);
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+.step-pill:hover {
+  color: var(--ink);
+  border-color: var(--border-strong);
+}
+.step-pill.active {
+  background: var(--amb-soft);
+  border-color: var(--amb);
+  color: var(--ink);
+}
+.step-pill .num {
+  padding: 2px 7px;
+  height: 22px;
+  border-radius: 999px;
+  background: var(--bg-mist);
+  color: var(--ink-soft);
+  font-family: 'PM', monospace;
+  font-size: 11px;
+  font-variant-numeric: tabular-nums;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.step-pill.active .num {
+  background: var(--amb);
+  color: var(--ink);
+}
+/* Efek #2 (terinspirasi libraries.dev): titik indikator hidup bernapas pelan */
+.live-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 999px;
+  background: var(--amb-deep);
+  display: none;
+  flex: none;
+  box-shadow: 0 0 0 0 rgba(197, 134, 18, 0.42);
+}
+.step-pill.active .live-dot {
+  display: inline-block;
+  animation: arcSoftPulse 2.8s ease-in-out infinite;
+}
+@keyframes arcSoftPulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(197, 134, 18, 0.36); opacity: 0.92; }
+  55% { box-shadow: 0 0 0 5px rgba(197, 134, 18, 0); opacity: 1; }
+}
+
+.slider-row {
+  margin-top: 16px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.slider-label {
+  font-family: 'PM', monospace;
+  font-size: 11.5px;
+  color: var(--ink-mute);
+  white-space: nowrap;
+}
+.step-range {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 8px;
+  border-radius: 999px;
+  background: #E6ECF4;
+  outline: none;
+  cursor: pointer;
+}
+.step-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 24px;
+  height: 24px;
+  border-radius: 999px;
+  background: var(--amb);
+  border: 3px solid var(--ink);
+  box-shadow: 0 2px 8px rgba(16, 22, 31, 0.18);
+}
+.step-range::-moz-range-thumb {
+  width: 24px;
+  height: 24px;
+  border-radius: 999px;
+  background: var(--amb);
+  border: 3px solid var(--ink);
+}
+
+.demo-body {
+  display: grid;
+  grid-template-columns: 1.08fr 0.92fr;
+  gap: 32px;
+  padding: 32px 28px;
+  align-items: center;
+}
+.demo-kicker {
+  display: inline-block;
+  font-family: 'PM', monospace;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--amb-text);
+  background: var(--amb-soft);
+  padding: 5px 11px;
+  border-radius: 999px;
+}
+.demo-title {
+  margin-top: 14px;
+  font-family: 'AR', sans-serif;
+  font-weight: 800;
+  font-size: clamp(22px, 2.3vw, 27px);
+  line-height: 1.24;
+  letter-spacing: -0.01em;
+  word-spacing: 0.06em;
+  color: var(--ink);
+}
+.demo-text {
+  margin-top: 12px;
+  font-size: 15.5px;
+  line-height: 1.66;
+  color: var(--ink-soft);
+}
+.demo-sources {
+  margin-top: 18px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.src-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 11px;
+  border-radius: 9px;
+  background: var(--bg-mist);
+  border: 1px solid var(--border);
+  font-family: 'PM', monospace;
+  font-size: 11.5px;
+  color: var(--ink-soft);
+  transition: border-color 0.15s ease, color 0.15s ease, background 0.15s ease;
+}
+.src-chip:hover {
+  border-color: var(--ink);
+  background: #FFFFFF;
+  color: var(--ink);
+}
+
+.demo-viz {
+  background: var(--bg-cream);
+  border: 1px solid #EAE2D3;
+  border-radius: 18px;
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.viz-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+.viz-kicker {
+  font-family: 'PM', monospace;
+  font-size: 11.5px;
+  color: var(--ink-mute);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+.viz-big {
+  margin-top: 4px;
+  font-family: 'AR', sans-serif;
+  font-weight: 800;
+  font-size: clamp(24px, 2.6vw, 32px);
+  line-height: 1.12;
+  letter-spacing: -0.012em;
+  word-spacing: 0.06em;
+  font-variant-numeric: tabular-nums;
+  color: var(--ink);
+}
+.viz-note {
+  margin-top: 5px;
+  font-size: 13px;
+  color: var(--ink-soft);
+}
+.viz-cat {
+  width: 76px;
+  height: auto;
+  flex: none;
+}
+.viz-bars {
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+  padding-top: 14px;
+  border-top: 1px solid #E8DFCE;
+}
+.vbar-row {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.vbar-meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink);
+}
+.vbar-val {
+  font-family: 'PM', monospace;
+  font-size: 12px;
+  color: var(--ink-soft);
+  white-space: nowrap;
+}
+.vbar-track {
+  width: 100%;
+  height: 10px;
+  border-radius: 999px;
+  background: #ECE5D8;
+  overflow: hidden;
+}
+.vbar-fill {
+  height: 100%;
+  border-radius: 999px;
+  transition: width 0.32s ease;
+}
+.vbar-fill.amb { background: var(--amb); }
+.vbar-fill.ink { background: var(--ink); }
+.vbar-fill.cor { background: var(--cor); }
+.vbar-fill.slate { background: #9AA6B5; }
+
+.demo-foot {
+  padding: 16px 28px;
+  border-top: 1px solid var(--border);
+  background: #FCFDFE;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.demo-nav-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  border-radius: 11px;
+  border: 1px solid var(--border-strong);
+  background: #FFFFFF;
+  font-size: 13.5px;
+  font-weight: 700;
+  word-spacing: 0.04em;
+  color: var(--ink);
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+.demo-nav-btn:hover:not(:disabled) {
+  background: var(--bg-mist);
+  border-color: var(--ink);
+}
+.demo-nav-btn.primary {
+  background: var(--amb);
+  border-color: #E0A027;
+  border-bottom: 3px solid var(--amb-deep);
+}
+.demo-nav-btn:disabled {
+  opacity: 0.42;
+  cursor: not-allowed;
+}
+.demo-progress-txt {
+  font-family: 'PM', monospace;
+  font-size: 12px;
+  color: var(--ink-mute);
+}
+
+/* =========================================================
+   NARRATIVE ZIG-ZAG SECTIONS (Gaya Navraa, ruang kosong lega)
+   ========================================================= */
+.story-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 64px;
+  align-items: center;
+}
+.story-grid.flip .story-media {
+  order: -1;
+}
+.story-copy {
+  max-width: 450px;
+}
+.story-copy .sec-p {
+  margin-top: 16px;
+  font-size: 16.5px;
+}
+
+.story-card {
+  background: #FFFFFF;
+  border: 1px solid rgba(16, 22, 31, 0.09);
+  border-radius: 22px;
+  padding: 26px;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.85), 0 1px 2px rgba(16, 22, 31, 0.04), 0 14px 36px -14px rgba(16, 22, 31, 0.07);
+  position: relative;
+}
+.band-white .story-card {
+  background: var(--bg-mist);
+  border-color: #E3EAF3;
+  box-shadow: none;
+}
+
+.illus-transform {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.raw-doc {
+  background: #FFFFFF;
+  border: 1px dashed #C7D2E0;
+  border-radius: 14px;
+  padding: 14px 16px;
+}
+.raw-tag {
+  font-family: 'PM', monospace;
+  font-size: 11px;
+  color: var(--ink-mute);
+  text-transform: uppercase;
+}
+.raw-lines {
+  margin-top: 10px;
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr;
+  gap: 7px;
+}
+.raw-lines span {
+  height: 8px;
+  border-radius: 99px;
+  background: #E2E8F0;
+  display: block;
+}
+.raw-lines span.w { background: #CBD5E1; }
+.clean-card {
+  background: var(--ink);
+  color: var(--cream);
+  border-radius: 16px;
+  padding: 18px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+.clean-card small {
+  font-family: 'PM', monospace;
+  font-size: 11px;
+  color: var(--amb);
+  display: block;
+}
+.clean-card strong {
+  display: block;
+  margin-top: 4px;
+  font-family: 'AB', sans-serif;
+  font-size: 20px;
+  line-height: 1.24;
+  letter-spacing: -0.005em;
+  word-spacing: 0.08em;
+}
+.clean-card p {
+  margin-top: 4px;
+  font-size: 13px;
+  color: var(--mu-dark);
+}
+.clean-cat {
+  width: 78px;
+  flex: none;
+}
+
+.illus-versus {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  gap: 12px;
+  align-items: center;
+}
+.kubu-box {
+  background: var(--bg-cream);
+  border: 1px solid #E7DEC9;
+  border-radius: 16px;
+  padding: 18px 16px;
+  text-align: center;
+}
+.kubu-box.b {
+  background: var(--bg-mist);
+  border-color: #DCE5F0;
+}
+.kubu-tag {
+  font-family: 'PM', monospace;
+  font-size: 11px;
+  color: var(--ink-mute);
+  text-transform: uppercase;
+}
+.kubu-num {
+  margin-top: 8px;
+  font-family: 'AB', sans-serif;
+  font-size: 28px;
+  color: var(--ink);
+}
+.kubu-box.a .kubu-num { color: var(--amb-text); }
+.kubu-box.b .kubu-num { color: var(--cor-text); }
+.kubu-desc {
+  margin-top: 4px;
+  font-size: 13px;
+  color: var(--ink-soft);
+}
+.vs-dot {
+  width: 38px;
+  height: 38px;
+  border-radius: 999px;
+  background: var(--ink);
+  color: var(--amb);
+  font-family: 'AB', sans-serif;
+  font-size: 12px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.versus-foot {
+  margin-top: 16px;
+  padding-top: 14px;
+  border-top: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 13.5px;
+  color: var(--ink-soft);
+}
+.versus-foot img {
+  width: 68px;
+  flex: none;
+}
+
+.illus-mobile {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 22px;
+}
+.phone-mock {
+  width: 215px;
+  background: var(--ink);
+  border-radius: 24px;
+  padding: 12px;
+  box-shadow: 0 18px 36px rgba(16, 22, 31, 0.16);
+  flex: none;
+}
+.phone-screen {
+  border-radius: 15px;
+  overflow: hidden;
+  border: 1px solid var(--line-dark);
+}
+.phone-screen img {
+  width: 100%;
+  display: block;
+}
+.format-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.fmt-item {
+  background: #FFFFFF;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 14px 16px;
+}
+.fmt-item strong {
+  display: block;
+  font-size: 14.5px;
+  color: var(--ink);
+}
+.fmt-item span {
+  display: block;
+  margin-top: 3px;
+  font-size: 13px;
+  color: var(--ink-soft);
+}
+
+/* =========================================================
+   GALERI PILIHAN (Tepat 1 Section, 6 Karya + Lihat Semua)
+   ========================================================= */
+.filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 28px;
+}
+.filter-btn {
+  background: #FFFFFF;
+  border: 1px solid var(--border-strong);
+  color: var(--ink-soft);
+  border-radius: 999px;
+  padding: 9px 16px;
+  font-size: 13.5px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+.filter-btn:hover {
+  border-color: var(--ink);
+  color: var(--ink);
+}
+.filter-btn.active {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: #FFFFFF;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+.work-card {
+  background: #FFFFFF;
+  border: 1px solid rgba(16, 22, 31, 0.09);
+  border-radius: 20px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.9), 0 1px 2px rgba(16, 22, 31, 0.035);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+.work-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--border-strong);
+  box-shadow: 0 18px 36px -14px rgba(16, 22, 31, 0.11);
+}
+.work-card.hidden { display: none; }
+
+/* Panggung Framing Galeri (Adaptasi one.design & letmotion.com, Rp0 lokal) */
+.work-stage {
+  position: relative;
+  height: 326px;
+  padding: 11px 14px 11px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border-bottom: 1px solid rgba(16, 22, 31, 0.07);
+  overflow: hidden;
+}
+.stage-carousel {
+  background:
+    radial-gradient(65% 65% at 50% 42%, rgba(242, 179, 61, 0.11) 0%, rgba(242, 179, 61, 0) 72%),
+    linear-gradient(180deg, #F8F5EE 0%, #F1ECE0 100%);
+}
+.stage-reel {
+  background:
+    radial-gradient(65% 65% at 50% 42%, rgba(92, 138, 214, 0.11) 0%, rgba(92, 138, 214, 0) 72%),
+    linear-gradient(180deg, #F1F5FA 0%, #E7EEF7 100%);
+}
+.stage-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  position: relative;
+  z-index: 3;
+}
+.thumb-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: 'PM', monospace;
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  padding: 4px 9px;
+  border-radius: 999px;
+  background: rgba(16, 22, 31, 0.88);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+}
+.thumb-pill.carousel { color: var(--amb); }
+.thumb-pill.reel { color: var(--cor); }
+.loop-dot {
+  width: 5.5px;
+  height: 5.5px;
+  border-radius: 999px;
+  background: currentColor;
+  display: inline-block;
+  animation: arcLoopBreath 3s ease-in-out infinite;
+}
+@keyframes arcLoopBreath {
+  0%, 100% { opacity: 0.45; transform: scale(0.92); }
+  50% { opacity: 1; transform: scale(1.12); }
+}
+.stage-count {
+  font-family: 'PM', monospace;
+  font-size: 10.5px;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  color: var(--ink-soft);
+  background: rgba(255, 255, 255, 0.82);
+  border: 1px solid rgba(16, 22, 31, 0.08);
+  padding: 2px 8px;
+  border-radius: 999px;
+}
+
+.stage-canvas {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px 0;
+  position: relative;
+  z-index: 2;
+}
+
+/* Mockup HP 9:16 ramping untuk 3 karya Reel */
+.reel-phone {
+  position: relative;
+  width: 138px;
+  aspect-ratio: 9 / 16;
+  background: #10161F;
+  border-radius: 21px;
+  padding: 9px 5px 6px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow: 0 18px 34px -14px rgba(16, 22, 31, 0.36), 0 0 0 1px rgba(16, 22, 31, 0.14);
+  cursor: pointer;
+  transition: transform 0.22s ease;
+}
+.work-card:hover .reel-phone {
+  transform: translateY(-2px);
+}
+.reel-notch {
+  position: absolute;
+  top: 3.5px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 26px;
+  height: 2.5px;
+  border-radius: 99px;
+  background: #2C3A4E;
+  z-index: 6;
+  pointer-events: none;
+}
+.reel-screen {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  border-radius: 14.5px;
+  overflow: hidden;
+  background: var(--ink);
+}
+.reel-bars {
+  position: absolute;
+  top: 7px;
+  left: 7px;
+  right: 7px;
+  z-index: 5;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 3px;
+  pointer-events: none;
+}
+.reel-bar {
+  height: 2.5px;
+  border-radius: 99px;
+  background: rgba(255, 255, 255, 0.28);
+  transition: background 0.25s ease;
+}
+.reel-bar.is-done {
+  background: rgba(255, 255, 255, 0.88);
+}
+.reel-bar.is-active {
+  background: var(--amb);
+}
+
+/* Deck kartu bertumpuk 4:5 untuk 3 karya Carousel */
+.carousel-deck {
+  position: relative;
+  width: 186px;
+  aspect-ratio: 4 / 5;
+  cursor: pointer;
+  transform: translateX(-3px);
+}
+.deck-layer {
+  position: absolute;
+  inset: 0;
+  border-radius: 13px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  pointer-events: none;
+  transition: transform 0.24s ease;
+}
+.deck-back-2 {
+  z-index: 1;
+  background: #233042;
+  transform: translate(11px, 7px) rotate(2.8deg) scale(0.95);
+  opacity: 0.72;
+}
+.deck-back-1 {
+  z-index: 2;
+  background: #1A2433;
+  transform: translate(5.5px, 3.5px) rotate(1.4deg) scale(0.975);
+  opacity: 0.9;
+}
+.work-card:hover .deck-back-2 {
+  transform: translate(14px, 8px) rotate(3.6deg) scale(0.95);
+}
+.work-card:hover .deck-back-1 {
+  transform: translate(7px, 4px) rotate(1.8deg) scale(0.975);
+}
+.deck-front {
+  position: relative;
+  z-index: 3;
+  width: 100%;
+  height: 100%;
+  border-radius: 13px;
+  overflow: hidden;
+  background: var(--ink);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  box-shadow: 0 16px 30px -12px rgba(16, 22, 31, 0.30);
+}
+
+.loop-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  opacity: 0;
+  transition: opacity 0.45s ease;
+  pointer-events: none;
+}
+.loop-img.is-active {
+  opacity: 1;
+}
+
+/* Kontrol switcher manual 1/3 · 2/3 · 3/3 */
+.stage-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  z-index: 3;
+}
+.stage-dots {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  background: rgba(255, 255, 255, 0.84);
+  border: 1px solid rgba(16, 22, 31, 0.08);
+  border-radius: 999px;
+  padding: 3px 5px;
+}
+.stage-dot {
+  border: none;
+  background: transparent;
+  color: var(--ink-mute);
+  font-family: 'PM', monospace;
+  font-size: 10.5px;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  padding: 3px 8px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background 0.16s ease, color 0.16s ease;
+}
+.stage-dot:hover {
+  color: var(--ink);
+}
+.stage-dot.is-active {
+  background: var(--ink);
+  color: #FFFFFF;
+}
+.reel-phone:focus-visible,
+.carousel-deck:focus-visible,
+.stage-dot:focus-visible {
+  outline: 2px solid var(--amb-deep);
+  outline-offset: 2px;
+}
+
+.work-body {
+  padding: 16px 18px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex: 1;
+}
+.work-title {
+  font-family: 'AR', sans-serif;
+  font-weight: 800;
+  font-size: 16px;
+  line-height: 1.34;
+  letter-spacing: -0.008em;
+  word-spacing: 0.05em;
+  color: var(--ink);
+}
+.work-meta {
+  font-family: 'PM', monospace;
+  font-size: 11.5px;
+  color: var(--ink-mute);
+}
+.work-src {
+  margin-top: auto;
+  padding-top: 10px;
+  border-top: 1px dashed var(--border);
+  font-family: 'PM', monospace;
+  font-size: 11.5px;
+  color: var(--amb-text);
+}
+
+.gallery-more {
+  margin-top: 34px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+}
+.gallery-more p {
+  font-size: 15px;
+  color: var(--ink-soft);
+}
+.more-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+.btn-outline {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 20px;
+  border-radius: 13px;
+  background: #FFFFFF;
+  border: 1.5px solid var(--border-strong);
+  border-bottom: 3px solid var(--border-strong);
+  font-size: 14.5px;
+  font-weight: 700;
+  word-spacing: 0.04em;
+  color: var(--ink);
+  transition: transform 0.12s ease, border-color 0.15s ease;
+}
+.btn-outline:hover {
+  border-color: var(--ink);
+  transform: translateY(-1px);
+}
+
+/* =========================================================
+   YANG TIDAK AKAN BERUBAH (3 Janji Editorial)
+   ========================================================= */
+.promise-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+.promise-card {
+  background: rgba(250, 247, 240, 0.92);
+  border: 1px solid rgba(16, 22, 31, 0.09);
+  border-radius: 20px;
+  padding: 28px 26px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.85);
+}
+.promise-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.promise-num {
+  font-family: 'PM', monospace;
+  font-size: 11.5px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  color: var(--ink-mute);
+  font-variant-numeric: tabular-nums;
+}
+.promise-ico {
+  width: 46px;
+  height: 46px;
+  border-radius: 14px;
+  background: #FFFFFF;
+  border: 1px solid #E8DFCE;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--ink);
+}
+.promise-card h3 {
+  font-family: 'AR', sans-serif;
+  font-weight: 800;
+  font-size: 19px;
+  line-height: 1.28;
+  letter-spacing: -0.008em;
+  word-spacing: 0.06em;
+  color: var(--ink);
+}
+.promise-card p {
+  font-size: 15px;
+  line-height: 1.65;
+  color: var(--ink-soft);
+}
+
+/* =========================================================
+   CLOSING CTA + SCENIC TRANSITION + BIG FOOTER
+   ========================================================= */
+.closing-wrap {
+  background:
+    radial-gradient(60% 45% at 50% 8%, rgba(242, 179, 61, 0.09) 0%, rgba(242, 179, 61, 0) 70%),
+    linear-gradient(180deg, #FFFFFF 0%, #FAF7F0 40%, #F1EADC 100%);
+  border-top: 1px solid rgba(16, 22, 31, 0.065);
+  padding-top: 32px;
+}
+.closing-cta {
+  text-align: center;
+  max-width: 680px;
+  margin: 0 auto 2px;
+  padding: 0 24px;
+}
+.closing-cta .sec-h2 {
+  font-size: clamp(25px, 2.55vw, 32px);
+}
+.closing-cta .sec-p {
+  margin-top: 8px;
+  font-size: 15px;
+  max-width: 54ch;
+  margin-left: auto;
+  margin-right: auto;
+}
+.closing-btns {
+  margin-top: 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+.closing-btns .btn-primary {
+  padding: 12px 26px;
+}
+
+.footer-scene {
+  position: relative;
+  width: 100%;
+  line-height: 0;
+  margin-top: 0;
+  overflow: hidden;
+}
+.scene-svg {
+  width: 100%;
+  height: 204px;
+  display: block;
+}
+
+.site-foot {
+  background: var(--ink);
+  color: var(--cream);
+  padding: 30px 0 24px;
+}
+.foot-grid {
+  display: grid;
+  grid-template-columns: 1.45fr 1fr 1fr 1fr;
+  gap: 36px;
+}
+.foot-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-family: 'AR', sans-serif;
+  font-weight: 800;
+  font-size: 20px;
+  letter-spacing: -0.006em;
+  word-spacing: 0.14em;
+  color: var(--cream);
+}
+.foot-brand .brand-bars i {
+  background: var(--cream);
+}
+.foot-brand .brand-bars i:nth-child(3) {
+  background: var(--amb);
+}
+.foot-tagline {
+  margin-top: 10px;
+  font-size: 14px;
+  line-height: 1.56;
+  color: var(--mu-dark);
+  max-width: 31ch;
+}
+.foot-mail {
+  margin-top: 14px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 14px;
+  border-radius: 11px;
+  background: var(--surf-dark);
+  border: 1px solid var(--line-dark);
+  font-family: 'PM', monospace;
+  font-size: 13px;
+  color: var(--amb);
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+.foot-mail:hover {
+  border-color: var(--amb);
+  background: #1D293B;
+}
+.foot-col h4 {
+  font-size: 14px;
+  font-weight: 700;
+  color: #FFFFFF;
+  margin-bottom: 10px;
+  letter-spacing: 0.01em;
+}
+.foot-col ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.foot-col a {
+  font-size: 14px;
+  color: var(--mu-dark);
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: color 0.15s ease;
+}
+.foot-col a:hover {
+  color: var(--amb);
+}
+.foot-bottom {
+  margin-top: 24px;
+  padding-top: 16px;
+  border-top: 1px solid var(--line-dark);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 13px;
+  color: var(--mu-dark);
+}
+.foot-bottom .mono {
+  font-family: 'PM', monospace;
+  font-size: 12px;
+}
+
+/* =========================================================
+   RESPONSIVE (Mobile-First Polish)
+   ========================================================= */
+@media (max-width: 960px) {
+  .hero-grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+    padding: 36px 0 32px;
+    text-align: center;
+  }
+  .hero-copy {
+    margin: 0 auto;
+  }
+  .hero-dek {
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .hero-actions {
+    align-items: center;
+  }
+  .demo-body {
+    grid-template-columns: 1fr;
+  }
+  .story-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+  .story-grid.flip .story-media {
+    order: 0;
+  }
+  .story-copy {
+    max-width: none;
+  }
+  .gallery-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .promise-grid {
+    grid-template-columns: 1fr;
+  }
+  .foot-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .wrap { padding: 0 18px; }
+  .topbar-in { height: 60px; }
+  .nav-links { display: none; }
+  .brand {
+    font-size: 17.5px;
+    letter-spacing: -0.005em;
+    word-spacing: 0.13em;
+  }
+  .hero-sec {
+    min-height: calc(100svh - 60px);
+  }
+  .hero-grid {
+    padding: 26px 0 24px;
+    gap: 20px;
+  }
+  .mascot-stage {
+    max-width: 248px;
+  }
+  .hero-title {
+    font-size: 27.5px;
+    line-height: 1.2;
+    letter-spacing: -0.008em;
+    word-spacing: 0.07em;
+  }
+  .hero-title .hl::after {
+    height: 9px;
+    bottom: 2px;
+  }
+  .hero-dek {
+    font-size: 14.8px;
+    line-height: 1.58;
+    margin-top: 12px;
+  }
+  .hero-actions {
+    margin-top: 20px;
+    width: 100%;
+  }
+  .btn-primary {
+    width: 100%;
+    min-width: 0;
+  }
+  .chip-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+    padding: 12px 0;
+  }
+  .cat-chip {
+    justify-content: flex-start;
+    padding: 8px 10px;
+    font-size: 13px;
+    gap: 8px;
+  }
+  .chip-badge {
+    width: 30px;
+    height: 30px;
+  }
+  .band { padding: 64px 0; }
+  .sec-center { margin-bottom: 30px; }
+  .demo-top { padding: 18px 16px 14px; }
+  .step-pills { gap: 6px; }
+  .step-pill {
+    flex-direction: column;
+    gap: 4px;
+    padding: 9px 6px;
+    font-size: 11.5px;
+    text-align: center;
+  }
+  .demo-body { padding: 22px 16px; gap: 20px; }
+  .demo-foot { padding: 14px 16px; }
+  .demo-progress-txt { display: none; }
+  .illus-versus { grid-template-columns: 1fr; }
+  .vs-dot { margin: 0 auto; }
+  .illus-mobile { flex-direction: column; }
+  .gallery-grid { grid-template-columns: 1fr; gap: 18px; }
+  .work-stage { height: 326px; }
+  .reel-phone { width: 138px; }
+  .carousel-deck { width: 188px; }
+  .closing-wrap { padding-top: 40px; }
+  .closing-cta { padding: 0 18px; }
+  .closing-cta .sec-h2 { font-size: 25px; }
+  .closing-btns { width: 100%; }
+  .scene-svg { height: 174px; }
+  .site-foot { padding: 30px 0 26px; }
+  .foot-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 24px 18px;
+  }
+  .foot-col.brand-col {
+    grid-column: 1 / -1;
+  }
+  .foot-col.corr-col {
+    grid-column: 1 / -1;
+    padding-top: 4px;
+  }
+  .foot-col.corr-col ul {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 10px 18px;
+  }
+  .foot-bottom {
+    margin-top: 26px;
+    padding-top: 16px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    font-size: 12.5px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .demo-beam-shell::before,
+  .step-pill.active .live-dot,
+  .loop-dot {
+    animation: none !important;
+  }
+  .demo-beam-shell::before {
+    opacity: 0;
+  }
+  .loop-img {
+    transition: none;
+  }
+}
+</style>
+</head>
+<body>
+<svg class="grain-defs" aria-hidden="true" focusable="false">
+  <filter id="arc-paper-grain">
+    <feTurbulence type="fractalNoise" baseFrequency="0.82" numOctaves="2" stitchTiles="stitch"/>
+  </filter>
+</svg>
+
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="#atas" aria-label="Data by Arc beranda">
+      <span class="brand-bars" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span>Data by Arc</span>
+    </a>
+
+    <div class="nav-right">
+      <nav class="nav-links" aria-label="Navigasi utama">
+        <a href="#demo">Cara Kerja</a>
+        <a href="#galeri">Karya Pilihan</a>
+        <a href="#prinsip">Prinsip</a>
+      </nav>
+
+      <div class="social-menu">
+        <button class="social-trigger" id="social-btn" type="button" aria-expanded="false" aria-controls="social-dd">
+          <span>Sosial Media</span>
+          <svg class="ico" width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 9.5L12 15l5.5-5.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+        </button>
+        <div class="social-dropdown" id="social-dd" role="menu">
+          <a href="https://www.threads.net/@databyarc" target="_blank" rel="noopener noreferrer" role="menuitem">
+            <span>Threads</span>
+            <small>@databyarc</small>
+          </a>
+          <a href="https://www.instagram.com/databyarc/" target="_blank" rel="noopener noreferrer" role="menuitem">
+            <span>Instagram</span>
+            <small>@databyarc</small>
+          </a>
+          <a href="https://www.facebook.com/1526385817215158" target="_blank" rel="noopener noreferrer" role="menuitem">
+            <span>Facebook Page</span>
+            <small>Data by Arc</small>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="atas">
+
+  <!-- 1. HERO 1 LAYAR PENUH + 1 CTA UTAMA + STRIP CHIP KATEGORI -->
+  <section class="hero-sec grain-surface">
+    <svg class="grain-layer" aria-hidden="true" focusable="false"><rect width="100%" height="100%" filter="url(#arc-paper-grain)"/></svg>
+    <div class="wrap hero-grid">
+      <div class="hero-visual">
+        <div class="mascot-stage">
+          <svg class="mascot-backdrop" viewBox="0 0 420 380" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M52 308 C42 152 106 46 210 46 C314 46 378 152 368 308 Z" fill="#FAF4E6"/>
+            <rect x="78" y="218" width="28" height="72" rx="8" fill="#E8EEF6"/>
+            <rect x="114" y="182" width="28" height="108" rx="8" fill="#FCE9C0"/>
+            <rect x="304" y="198" width="26" height="92" rx="8" fill="#FDE1DC"/>
+            <rect x="338" y="158" width="26" height="132" rx="8" fill="#E8EEF6"/>
+            <ellipse cx="210" cy="312" rx="164" ry="18" fill="#F1E7D2"/>
+            <circle cx="88" cy="112" r="7" fill="#F2B33D" opacity="0.55"/>
+            <circle cx="332" cy="96" r="6" fill="#FF6B57" opacity="0.48"/>
+            <circle cx="352" cy="126" r="3.5" fill="#9AA6B5" opacity="0.55"/>
+            <circle cx="72" cy="148" r="4" fill="#9AA6B5" opacity="0.55"/>
+            <path d="M84 170 L132 146 L178 156 L246 112 L318 122" fill="none" stroke="#DCE5F0" stroke-width="3" stroke-linecap="round" stroke-dasharray="6 6"/>
+          </svg>
+          <img class="hero-cat" src="assets/mascot/light/cat-idle.svg" width="248" height="217" alt="Maskot kucing Arc menyapa dari Data by Arc">
+        </div>
+      </div>
+
+      <div class="hero-copy">
+        <h1 class="hero-title">
+          Hal sepele sehari-hari,<br>dijawab pakai <span class="hl">data resmi.</span>
+        </h1>
+        <p class="hero-dek">
+          Cerita visual berbahasa Indonesia soal dompet, jajan, dan kebiasaan kita, lengkap dengan tautan sumber resmi dan 100% non-politik.
+        </p>
+        <div class="hero-actions">
+          <a class="btn-primary" href="#demo">
+            <span>Coba bedah 1 topik</span>
+            <svg class="ico" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="#10161F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+          </a>
+          <a class="hero-sublink" href="#galeri">
+            <span>atau lihat 6 karya pilihan</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="chip-strip">
+      <div class="wrap chip-list" role="navigation" aria-label="Kategori topik sehari-hari">
+        <button class="cat-chip" type="button" data-jump-demo="qris">
+          <span class="chip-badge amb"><svg class="ico" width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5" stroke="currentColor" stroke-width="2" fill="none"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5" stroke="currentColor" stroke-width="2" fill="none"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5" stroke="currentColor" stroke-width="2" fill="none"/><path d="M14 14h2.5v2.5H14zm4 0h2.5v2.5H18zm-4 4h2.5v2.5H14zm4 0h2.5v2.5H18z" fill="currentColor"/></svg></span>
+          <span>Dompet &amp; QRIS</span>
+        </button>
+        <button class="cat-chip" type="button" data-jump-demo="kopi">
+          <span class="chip-badge cor"><svg class="ico" width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h12v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V9z" stroke="currentColor" stroke-width="2" fill="none"/><path d="M16 10h2a2.5 2.5 0 0 1 0 5h-2" stroke="currentColor" stroke-width="2" fill="none"/><path d="M8 4.5c0 1.2 1 1.6 1 2.5M12 4.5c0 1.2 1 1.6 1 2.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" fill="none"/></svg></span>
+          <span>Kopi &amp; Jajan</span>
+        </button>
+        <button class="cat-chip" type="button" data-jump-demo="mie">
+          <span class="chip-badge amb"><svg class="ico" width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 11.5h17a8.5 8.5 0 0 1-17 0z" stroke="currentColor" stroke-width="2" fill="none"/><path d="M8.5 20h7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M9 5.5l6-2M9.5 8.5l5.5-1.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span>
+          <span>Mie &amp; Pangan</span>
+        </button>
+        <a class="cat-chip" href="#galeri">
+          <span class="chip-badge mist"><svg class="ico" width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" stroke="currentColor" stroke-width="2" fill="none"/><path d="M12 7.5V12l3 2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg></span>
+          <span>Waktu &amp; Layar</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. DEMO INTERAKTIF: HAL SEPELE -> ANGKA RESMI -> INSIGHT -->
+  <section id="demo" class="band band-mist">
+    <div class="wrap">
+      <div class="sec-center">
+        <div class="sec-index">01 · Cara Kerja</div>
+        <h2 class="sec-h2">Mulai dari rasa penasaran kecil.</h2>
+        <p class="sec-p">
+          Pilih satu kebiasaan sehari-hari di bawah, lalu klik atau geser tiga tahapnya untuk melihat bagaimana pertanyaan ringan berubah menjadi cerita berbasis data resmi.
+        </p>
+      </div>
+
+      <div class="demo-tabs" role="tablist" aria-label="Pilih contoh topik data">
+        <button class="demo-tab active" type="button" data-topic="qris" aria-selected="true">Jajan Rp5.000 Scan QRIS</button>
+        <button class="demo-tab" type="button" data-topic="kopi" aria-selected="false">Kopi Susu Kedai vs Sachet</button>
+        <button class="demo-tab" type="button" data-topic="mie" aria-selected="false">Mie Instan #2 Dunia</button>
+      </div>
+
+      <div class="demo-beam-shell">
+      <div class="demo-card" id="demo-card">
+        <div class="demo-top">
+          <div class="step-pills" role="tablist" aria-label="Tahapan bedah data">
+            <button class="step-pill active" type="button" data-step="0" aria-selected="true">
+              <span class="num">01</span>
+              <span>Hal Sepele</span>
+              <i class="live-dot" aria-hidden="true"></i>
+            </button>
+            <button class="step-pill" type="button" data-step="1" aria-selected="false">
+              <span class="num">02</span>
+              <span>Angka Resmi</span>
+              <i class="live-dot" aria-hidden="true"></i>
+            </button>
+            <button class="step-pill" type="button" data-step="2" aria-selected="false">
+              <span class="num">03</span>
+              <span>Insight</span>
+              <i class="live-dot" aria-hidden="true"></i>
+            </button>
+          </div>
+
+          <div class="slider-row">
+            <span class="slider-label">Geser alur</span>
+            <input class="step-range" id="step-range" type="range" min="0" max="2" step="1" value="0" aria-label="Geser langkah bedah data dari 1 sampai 3">
+            <span class="slider-label" id="step-counter">1 / 3</span>
+          </div>
+        </div>
+
+        <div class="demo-body">
+          <div>
+            <span class="demo-kicker" id="d-kicker">Langkah 1 · Hal Sepele</span>
+            <h3 class="demo-title" id="d-title">Dompet makin jarang dibuka saat jajan harian.</h3>
+            <p class="demo-text" id="d-body">Beli gorengan, parkir, atau es teh Rp5.000 pun sekarang refleks angkat HP. Benarkah uang tunai mulai ditinggalkan, atau cuma terasa di kota besar saja?</p>
+            <div class="demo-sources" id="d-sources"></div>
+          </div>
+
+          <div class="demo-viz" aria-live="polite">
+            <div class="viz-head">
+              <div>
+                <div class="viz-kicker" id="d-mlabel">Pertanyaan pemicu</div>
+                <div class="viz-big" id="d-mval">Rp5.000</div>
+                <div class="viz-note" id="d-mnote">Nominal receh yang dulu hampir selalu pakai uang tunai</div>
+              </div>
+              <img class="viz-cat" id="d-cat" src="assets/mascot/light/cat-mikir.svg" width="76" height="68" alt="Maskot Arc sedang berpikir">
+            </div>
+            <div class="viz-bars" id="d-bars"></div>
+          </div>
+        </div>
+
+        <div class="demo-foot">
+          <button class="demo-nav-btn" id="btn-prev" type="button" disabled>
+            <svg class="ico" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" stroke="#10161F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+            <span>Sebelumnya</span>
+          </button>
+          <span class="demo-progress-txt" id="d-prog">Langkah 1 dari 3 · Hal Sepele</span>
+          <button class="demo-nav-btn primary" id="btn-next" type="button">
+            <span id="btn-next-label">Lihat Angka Resmi</span>
+            <svg class="ico" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="#10161F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+          </button>
+        </div>
+      </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. SECTION NARATIF ZIG-ZAG A (Teks Kiri, Ilustrasi Kanan) -->
+  <section id="cerita" class="band band-white">
+    <div class="wrap story-grid">
+      <div class="story-copy">
+        <h2 class="sec-h2">Angka resmi <span class="accent-amb">tidak harus</span> bikin ngantuk.</h2>
+        <p class="sec-p">
+          Publikasi BPS, Bank Indonesia, atau OJK sering hadir dalam ratusan halaman tabel. Kami membacanya sampai catatan kaki, menghitung ulang rasionya, lalu merangkum intinya dalam bahasa yang enak diikuti.
+        </p>
+      </div>
+
+      <div class="story-media">
+        <div class="story-card illus-transform">
+          <div class="raw-doc">
+            <div class="raw-tag">Lampiran publikasi · 142 halaman tabel mentah</div>
+            <div class="raw-lines">
+              <span class="w"></span><span></span><span></span>
+              <span></span><span class="w"></span><span></span>
+              <span class="w"></span><span></span><span class="w"></span>
+            </div>
+          </div>
+
+          <div class="clean-card">
+            <div>
+              <small>RINGKASAN DATA BY ARC</small>
+              <strong>802 scan QRIS / detik</strong>
+              <p>Rata-rata Rp47.864 per transaksi. Sumber: Bank Indonesia, Sem I 2026.</p>
+            </div>
+            <img class="clean-cat" src="assets/mascot/dark/cat-halo.svg" width="78" height="68" alt="Maskot Arc menyapa">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. SECTION NARATIF ZIG-ZAG B (Ilustrasi Kiri, Teks Kanan) -->
+  <section class="band band-cream">
+    <div class="wrap story-grid flip">
+      <div class="story-copy">
+        <h2 class="sec-h2">Dua kubu, <span class="accent-cor">tanpa menggurui.</span></h2>
+        <p class="sec-p">
+          Tim kopi kedai atau tim sachet, tim jalan jauh atau tim santai di dalam kota. Kami meletakkan angka kedua sisi di meja yang sama, lalu membiarkan kamu menarik kesimpulan sendiri.
+        </p>
+      </div>
+
+      <div class="story-media">
+        <div class="story-card">
+          <div class="illus-versus">
+            <div class="kubu-box a">
+              <div class="kubu-tag">Kubu Sachet</div>
+              <div class="kubu-num">53%</div>
+              <div class="kubu-desc">Pilih kopi susu instan</div>
+            </div>
+            <span class="vs-dot">VS</span>
+            <div class="kubu-box b">
+              <div class="kubu-tag">Kubu Kedai</div>
+              <div class="kubu-num">28%</div>
+              <div class="kubu-desc">Pilih es kopi susu kedai</div>
+            </div>
+          </div>
+          <div class="versus-foot">
+            <span>Survei Jakpat (April 2025, multi-jawaban). Tidak ada kubu yang disalahkan.</span>
+            <img src="assets/mascot/light/cat-tunjuk-kanan.svg" width="68" height="60" alt="Maskot Arc menunjuk perbandingan data">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. SECTION NARATIF ZIG-ZAG C (Teks Kiri, Ilustrasi Kanan) -->
+  <section class="band band-white">
+    <div class="wrap story-grid">
+      <div class="story-copy">
+        <h2 class="sec-h2">Enak dibaca <span class="accent-amb">di layar HP.</span></h2>
+        <p class="sec-p">
+          Tanpa grafik kecil yang harus diperbesar berkali-kali. Setiap cerita kami susun dari nol untuk layar vertikal, baik sebagai Carousel 6 slide di Threads maupun Reel 60 detik di Instagram dan Facebook.
+        </p>
+      </div>
+
+      <div class="story-media">
+        <div class="story-card illus-mobile">
+          <div class="phone-mock">
+            <div class="phone-screen">
+              <img src="assets/gallery/04-1.webp" width="440" height="550" loading="lazy" decoding="async" alt="Cuplikan slide QRIS Data by Arc di layar ponsel">
+            </div>
+          </div>
+          <div class="format-stack">
+            <div class="fmt-item">
+              <strong>Carousel 4:5 (Threads)</strong>
+              <span>6 slide ringkas dengan tautan sumber di tiap catatan kaki.</span>
+            </div>
+            <div class="fmt-item">
+              <strong>Reel 60 detik (IG &amp; FB)</strong>
+              <span>Grafik gerak tenang dengan analogi yang dekat di telinga.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. GALERI PILIHAN (Tepat 1 Section, 6 Karya + Lihat Semua) -->
+  <section id="galeri" class="band band-mist">
+    <div class="wrap">
+      <div class="sec-center">
+        <div class="sec-index">02 · Karya Pilihan</div>
+        <h2 class="sec-h2">Beberapa cerita yang sudah kami bedah.</h2>
+        <p class="sec-p">
+          Enam karya pilihan dari arsip Carousel dan Reel kami, semuanya berangkat dari pertanyaan ringan sehari-hari.
+        </p>
+      </div>
+
+      <div class="filter-bar" role="tablist" aria-label="Filter format karya pilihan">
+        <button class="filter-btn active" type="button" data-filter="all" aria-pressed="true">Semua (6)</button>
+        <button class="filter-btn" type="button" data-filter="carousel" aria-pressed="false">Carousel (3)</button>
+        <button class="filter-btn" type="button" data-filter="reel" aria-pressed="false">Reel (3)</button>
+      </div>
+
+      <div class="gallery-grid" id="gallery-grid">
+        
+        <article class="work-card" data-kind="carousel" data-work-idx="0" data-frame="0">
+          <div class="work-stage stage-carousel">
+            <div class="stage-top">
+              <span class="thumb-pill carousel"><i class="loop-dot" aria-hidden="true"></i>CAROUSEL</span>
+              <span class="stage-count" aria-live="off">1/3</span>
+            </div>
+            <div class="stage-canvas">
+              
+            <div class="carousel-deck" data-loop-trigger role="button" tabindex="0" aria-label="Ganti cuplikan slide Jajan Rp5.000 Scan QRIS: 802 Kali per Detik">
+              <span class="deck-layer deck-back-2" aria-hidden="true"></span>
+              <span class="deck-layer deck-back-1" aria-hidden="true"></span>
+              <div class="deck-front">
+                <img class="loop-img is-active" src="assets/gallery/04-1.webp" width="440" height="550" loading="lazy" decoding="async" alt="Jajan Rp5.000 Scan QRIS: 802 Kali per Detik (Sampul, frame 1 dari 3)"><img class="loop-img" src="assets/gallery/04-2.webp" width="440" height="550" loading="lazy" decoding="async" alt="Jajan Rp5.000 Scan QRIS: 802 Kali per Detik (Angka kunci, frame 2 dari 3)"><img class="loop-img" src="assets/gallery/04-3.webp" width="440" height="550" loading="lazy" decoding="async" alt="Jajan Rp5.000 Scan QRIS: 802 Kali per Detik (Penutup, frame 3 dari 3)">
+              </div>
+            </div>
+            </div>
+            <div class="stage-controls" role="group" aria-label="Pilih cuplikan Jajan Rp5.000 Scan QRIS: 802 Kali per Detik">
+              <div class="stage-dots"><button class="stage-dot is-active" type="button" data-frame="0" aria-pressed="true" aria-label="Sampul: frame 1 dari 3"><span>1/3</span></button><button class="stage-dot" type="button" data-frame="1" aria-pressed="false" aria-label="Angka kunci: frame 2 dari 3"><span>2/3</span></button><button class="stage-dot" type="button" data-frame="2" aria-pressed="false" aria-label="Penutup: frame 3 dari 3"><span>3/3</span></button></div>
+            </div>
+          </div>
+          <div class="work-body">
+            <h3 class="work-title">Jajan Rp5.000 Scan QRIS: 802 Kali per Detik</h3>
+            <p class="work-meta">6 slide · Carousel · 5 sumber resmi</p>
+            <div class="work-src">Bank Indonesia (Sem I & Okt 2026)</div>
+          </div>
+        </article>
+        <article class="work-card" data-kind="reel" data-work-idx="1" data-frame="0">
+          <div class="work-stage stage-reel">
+            <div class="stage-top">
+              <span class="thumb-pill reel"><i class="loop-dot" aria-hidden="true"></i>REEL IG+FB</span>
+              <span class="stage-count" aria-live="off">1/3</span>
+            </div>
+            <div class="stage-canvas">
+              
+            <div class="reel-phone" data-loop-trigger role="button" tabindex="0" aria-label="Ganti cuplikan frame Kopi Susu Kedai vs Kopi Sachet">
+              <div class="reel-notch" aria-hidden="true"></div>
+              <div class="reel-screen">
+                <div class="reel-bars" aria-hidden="true">
+                  <span class="reel-bar is-active"></span>
+                  <span class="reel-bar"></span>
+                  <span class="reel-bar"></span>
+                </div>
+                <img class="loop-img is-active" src="assets/gallery/03-1.webp" width="360" height="640" loading="lazy" decoding="async" alt="Kopi Susu Kedai vs Kopi Sachet (Hook, frame 1 dari 3)"><img class="loop-img" src="assets/gallery/03-2.webp" width="360" height="640" loading="lazy" decoding="async" alt="Kopi Susu Kedai vs Kopi Sachet (Angka kunci, frame 2 dari 3)"><img class="loop-img" src="assets/gallery/03-3.webp" width="360" height="640" loading="lazy" decoding="async" alt="Kopi Susu Kedai vs Kopi Sachet (Penutup, frame 3 dari 3)">
+              </div>
+            </div>
+            </div>
+            <div class="stage-controls" role="group" aria-label="Pilih cuplikan Kopi Susu Kedai vs Kopi Sachet">
+              <div class="stage-dots"><button class="stage-dot is-active" type="button" data-frame="0" aria-pressed="true" aria-label="Hook: frame 1 dari 3"><span>1/3</span></button><button class="stage-dot" type="button" data-frame="1" aria-pressed="false" aria-label="Angka kunci: frame 2 dari 3"><span>2/3</span></button><button class="stage-dot" type="button" data-frame="2" aria-pressed="false" aria-label="Penutup: frame 3 dari 3"><span>3/3</span></button></div>
+            </div>
+          </div>
+          <div class="work-body">
+            <h3 class="work-title">Kopi Susu Kedai vs Kopi Sachet</h3>
+            <p class="work-meta">60 detik · Reel · 5 sumber resmi</p>
+            <div class="work-src">USDA FAS 2026, Jakpat 2025</div>
+          </div>
+        </article>
+        <article class="work-card" data-kind="carousel" data-work-idx="2" data-frame="0">
+          <div class="work-stage stage-carousel">
+            <div class="stage-top">
+              <span class="thumb-pill carousel"><i class="loop-dot" aria-hidden="true"></i>CAROUSEL</span>
+              <span class="stage-count" aria-live="off">1/3</span>
+            </div>
+            <div class="stage-canvas">
+              
+            <div class="carousel-deck" data-loop-trigger role="button" tabindex="0" aria-label="Ganti cuplikan slide Mie Instan RI di Papan Atas Konsumsi Dunia">
+              <span class="deck-layer deck-back-2" aria-hidden="true"></span>
+              <span class="deck-layer deck-back-1" aria-hidden="true"></span>
+              <div class="deck-front">
+                <img class="loop-img is-active" src="assets/gallery/12-1.webp" width="440" height="550" loading="lazy" decoding="async" alt="Mie Instan RI di Papan Atas Konsumsi Dunia (Sampul, frame 1 dari 3)"><img class="loop-img" src="assets/gallery/12-2.webp" width="440" height="550" loading="lazy" decoding="async" alt="Mie Instan RI di Papan Atas Konsumsi Dunia (Angka kunci, frame 2 dari 3)"><img class="loop-img" src="assets/gallery/12-3.webp" width="440" height="550" loading="lazy" decoding="async" alt="Mie Instan RI di Papan Atas Konsumsi Dunia (Penutup, frame 3 dari 3)">
+              </div>
+            </div>
+            </div>
+            <div class="stage-controls" role="group" aria-label="Pilih cuplikan Mie Instan RI di Papan Atas Konsumsi Dunia">
+              <div class="stage-dots"><button class="stage-dot is-active" type="button" data-frame="0" aria-pressed="true" aria-label="Sampul: frame 1 dari 3"><span>1/3</span></button><button class="stage-dot" type="button" data-frame="1" aria-pressed="false" aria-label="Angka kunci: frame 2 dari 3"><span>2/3</span></button><button class="stage-dot" type="button" data-frame="2" aria-pressed="false" aria-label="Penutup: frame 3 dari 3"><span>3/3</span></button></div>
+            </div>
+          </div>
+          <div class="work-body">
+            <h3 class="work-title">Mie Instan RI di Papan Atas Konsumsi Dunia</h3>
+            <p class="work-meta">6 slide · Carousel · 6 sumber resmi</p>
+            <div class="work-src">WINA 2025, BPS 2026, Jakpat</div>
+          </div>
+        </article>
+        <article class="work-card" data-kind="reel" data-work-idx="3" data-frame="0">
+          <div class="work-stage stage-reel">
+            <div class="stage-top">
+              <span class="thumb-pill reel"><i class="loop-dot" aria-hidden="true"></i>REEL IG+FB</span>
+              <span class="stage-count" aria-live="off">1/3</span>
+            </div>
+            <div class="stage-canvas">
+              
+            <div class="reel-phone" data-loop-trigger role="button" tabindex="0" aria-label="Ganti cuplikan frame Jalanan vs Layar HP: Hilangnya 10+ Jam Sehari">
+              <div class="reel-notch" aria-hidden="true"></div>
+              <div class="reel-screen">
+                <div class="reel-bars" aria-hidden="true">
+                  <span class="reel-bar is-active"></span>
+                  <span class="reel-bar"></span>
+                  <span class="reel-bar"></span>
+                </div>
+                <img class="loop-img is-active" src="assets/gallery/02-1.webp" width="360" height="640" loading="lazy" decoding="async" alt="Jalanan vs Layar HP: Hilangnya 10+ Jam Sehari (Hook, frame 1 dari 3)"><img class="loop-img" src="assets/gallery/02-2.webp" width="360" height="640" loading="lazy" decoding="async" alt="Jalanan vs Layar HP: Hilangnya 10+ Jam Sehari (Angka kunci, frame 2 dari 3)"><img class="loop-img" src="assets/gallery/02-3.webp" width="360" height="640" loading="lazy" decoding="async" alt="Jalanan vs Layar HP: Hilangnya 10+ Jam Sehari (Penutup, frame 3 dari 3)">
+              </div>
+            </div>
+            </div>
+            <div class="stage-controls" role="group" aria-label="Pilih cuplikan Jalanan vs Layar HP: Hilangnya 10+ Jam Sehari">
+              <div class="stage-dots"><button class="stage-dot is-active" type="button" data-frame="0" aria-pressed="true" aria-label="Hook: frame 1 dari 3"><span>1/3</span></button><button class="stage-dot" type="button" data-frame="1" aria-pressed="false" aria-label="Angka kunci: frame 2 dari 3"><span>2/3</span></button><button class="stage-dot" type="button" data-frame="2" aria-pressed="false" aria-label="Penutup: frame 3 dari 3"><span>3/3</span></button></div>
+            </div>
+          </div>
+          <div class="work-body">
+            <h3 class="work-title">Jalanan vs Layar HP: Hilangnya 10+ Jam Sehari</h3>
+            <p class="work-meta">60 detik · Reel · 8 sumber resmi</p>
+            <div class="work-src">We Are Social 2025, BPS</div>
+          </div>
+        </article>
+        <article class="work-card" data-kind="carousel" data-work-idx="4" data-frame="0">
+          <div class="work-stage stage-carousel">
+            <div class="stage-top">
+              <span class="thumb-pill carousel"><i class="loop-dot" aria-hidden="true"></i>CAROUSEL</span>
+              <span class="stage-count" aria-live="off">1/3</span>
+            </div>
+            <div class="stage-canvas">
+              
+            <div class="carousel-deck" data-loop-trigger role="button" tabindex="0" aria-label="Ganti cuplikan slide Peta "Bocor Halus" Pengeluaran Harian RI">
+              <span class="deck-layer deck-back-2" aria-hidden="true"></span>
+              <span class="deck-layer deck-back-1" aria-hidden="true"></span>
+              <div class="deck-front">
+                <img class="loop-img is-active" src="assets/gallery/06-1.webp" width="440" height="550" loading="lazy" decoding="async" alt="Peta "Bocor Halus" Pengeluaran Harian RI (Sampul, frame 1 dari 3)"><img class="loop-img" src="assets/gallery/06-2.webp" width="440" height="550" loading="lazy" decoding="async" alt="Peta "Bocor Halus" Pengeluaran Harian RI (Angka kunci, frame 2 dari 3)"><img class="loop-img" src="assets/gallery/06-3.webp" width="440" height="550" loading="lazy" decoding="async" alt="Peta "Bocor Halus" Pengeluaran Harian RI (Penutup, frame 3 dari 3)">
+              </div>
+            </div>
+            </div>
+            <div class="stage-controls" role="group" aria-label="Pilih cuplikan Peta "Bocor Halus" Pengeluaran Harian RI">
+              <div class="stage-dots"><button class="stage-dot is-active" type="button" data-frame="0" aria-pressed="true" aria-label="Sampul: frame 1 dari 3"><span>1/3</span></button><button class="stage-dot" type="button" data-frame="1" aria-pressed="false" aria-label="Angka kunci: frame 2 dari 3"><span>2/3</span></button><button class="stage-dot" type="button" data-frame="2" aria-pressed="false" aria-label="Penutup: frame 3 dari 3"><span>3/3</span></button></div>
+            </div>
+          </div>
+          <div class="work-body">
+            <h3 class="work-title">Peta "Bocor Halus" Pengeluaran Harian RI</h3>
+            <p class="work-meta">6 slide · Carousel · 7 sumber resmi</p>
+            <div class="work-src">BPS Susenas & OJK SNLIK 2026</div>
+          </div>
+        </article>
+        <article class="work-card" data-kind="reel" data-work-idx="5" data-frame="0">
+          <div class="work-stage stage-reel">
+            <div class="stage-top">
+              <span class="thumb-pill reel"><i class="loop-dot" aria-hidden="true"></i>REEL IG+FB</span>
+              <span class="stage-count" aria-live="off">1/3</span>
+            </div>
+            <div class="stage-canvas">
+              
+            <div class="reel-phone" data-loop-trigger role="button" tabindex="0" aria-label="Ganti cuplikan frame Gas ke Luar Kota vs Staycation Akhir Tahun">
+              <div class="reel-notch" aria-hidden="true"></div>
+              <div class="reel-screen">
+                <div class="reel-bars" aria-hidden="true">
+                  <span class="reel-bar is-active"></span>
+                  <span class="reel-bar"></span>
+                  <span class="reel-bar"></span>
+                </div>
+                <img class="loop-img is-active" src="assets/gallery/05-1.webp" width="360" height="640" loading="lazy" decoding="async" alt="Gas ke Luar Kota vs Staycation Akhir Tahun (Hook, frame 1 dari 3)"><img class="loop-img" src="assets/gallery/05-2.webp" width="360" height="640" loading="lazy" decoding="async" alt="Gas ke Luar Kota vs Staycation Akhir Tahun (Angka kunci, frame 2 dari 3)"><img class="loop-img" src="assets/gallery/05-3.webp" width="360" height="640" loading="lazy" decoding="async" alt="Gas ke Luar Kota vs Staycation Akhir Tahun (Penutup, frame 3 dari 3)">
+              </div>
+            </div>
+            </div>
+            <div class="stage-controls" role="group" aria-label="Pilih cuplikan Gas ke Luar Kota vs Staycation Akhir Tahun">
+              <div class="stage-dots"><button class="stage-dot is-active" type="button" data-frame="0" aria-pressed="true" aria-label="Hook: frame 1 dari 3"><span>1/3</span></button><button class="stage-dot" type="button" data-frame="1" aria-pressed="false" aria-label="Angka kunci: frame 2 dari 3"><span>2/3</span></button><button class="stage-dot" type="button" data-frame="2" aria-pressed="false" aria-label="Penutup: frame 3 dari 3"><span>3/3</span></button></div>
+            </div>
+          </div>
+          <div class="work-body">
+            <h3 class="work-title">Gas ke Luar Kota vs Staycation Akhir Tahun</h3>
+            <p class="work-meta">56 detik · Reel · 6 sumber resmi</p>
+            <div class="work-src">BPS Wisnus 2024-2026, Kemenpar</div>
+          </div>
+        </article>
+      </div>
+
+      <div class="gallery-more">
+        <p>Ingin melihat arsip lengkap dan rilis terbaru tiap minggu?</p>
+        <div class="more-links">
+          <a class="btn-outline" href="https://www.threads.net/@databyarc" target="_blank" rel="noopener noreferrer">
+            <span>Lihat semua di Threads</span>
+            <svg class="ico" width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 5h5v5M10 14L19 5M18 13v5a1.5 1.5 0 0 1-1.5 1.5H6.5A1.5 1.5 0 0 1 5 18V7.5A1.5 1.5 0 0 1 6.5 6H11" stroke="#10161F" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+          </a>
+          <a class="btn-outline" href="https://www.instagram.com/databyarc/" target="_blank" rel="noopener noreferrer">
+            <span>Lihat semua di Instagram</span>
+            <svg class="ico" width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 5h5v5M10 14L19 5M18 13v5a1.5 1.5 0 0 1-1.5 1.5H6.5A1.5 1.5 0 0 1 5 18V7.5A1.5 1.5 0 0 1 6.5 6H11" stroke="#10161F" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. BLOK "YANG TIDAK AKAN BERUBAH." (3 Janji Editorial) -->
+  <section id="prinsip" class="band band-white grain-surface">
+    <svg class="grain-layer" aria-hidden="true" focusable="false"><rect width="100%" height="100%" filter="url(#arc-paper-grain)"/></svg>
+    <div class="wrap">
+      <div class="sec-center">
+        <div class="sec-index">03 · Prinsip</div>
+        <h2 class="sec-h2">Yang tidak akan berubah.</h2>
+        <p class="sec-p">
+          Tiga pegangan yang selalu kami jaga setiap kali menyusun cerita data.
+        </p>
+      </div>
+
+      <div class="promise-grid">
+        <article class="promise-card">
+          <div class="promise-head">
+            <span class="promise-ico"><svg class="ico" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 13.5a4.5 4.5 0 0 0 6.4.4l2.2-2.2a4.5 4.5 0 0 0-6.4-6.4L11 6.5" stroke="#10161F" stroke-width="2" stroke-linecap="round" fill="none"/><path d="M14 10.5a4.5 4.5 0 0 0-6.4-.4L5.4 12.3a4.5 4.5 0 0 0 6.4 6.4L13 17.5" stroke="#10161F" stroke-width="2" stroke-linecap="round" fill="none"/></svg></span>
+            <span class="promise-num">01</span>
+          </div>
+          <h3>Sumber resmi + URL persis</h3>
+          <p>
+            Setiap angka merujuk langsung ke publikasi primer seperti BPS, Bank Indonesia, OJK, dan lembaga riset terbuka, lengkap dengan tautan persisnya supaya kamu bisa memeriksa ulang kapan saja.
+          </p>
+        </article>
+
+        <article class="promise-card">
+          <div class="promise-head">
+            <span class="promise-ico"><svg class="ico" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5" stroke="#10161F" stroke-width="2" fill="none"/><path d="M8 3v4M16 3v4M3.5 10h17" stroke="#10161F" stroke-width="2" stroke-linecap="round"/><path d="M9 14.8l2 2 4-4" stroke="#10161F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg></span>
+            <span class="promise-num">02</span>
+          </div>
+          <h3>Data segar, maksimal 2 tahun</h3>
+          <p>
+            Kami mengutamakan rilis data terbaru dengan rentang paling lama 2 tahun. Bulan dan tahun publikasinya selalu ditulis terbuka di badan visual.
+          </p>
+        </article>
+
+        <article class="promise-card">
+          <div class="promise-head">
+            <span class="promise-ico"><svg class="ico" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5.5c0 4.6-3 8.1-7 9.5-4-1.4-7-4.9-7-9.5V6l7-3z" stroke="#10161F" stroke-width="2" fill="none"/><path d="M9 12l2 2 4-4" stroke="#10161F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg></span>
+            <span class="promise-num">03</span>
+          </div>
+          <h3>100% non-politik</h3>
+          <p>
+            Ruang ini khusus untuk rasa penasaran sehari-hari soal dompet, kebiasaan, makanan, dan waktu. Bebas agenda politik, bebas keributan partisan.
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. CTA PENUTUP + ILUSTRASI SENJA-MALAM + FOOTER BESAR -->
+  <div id="kontak" class="closing-wrap grain-surface">
+    <svg class="grain-layer" aria-hidden="true" focusable="false"><rect width="100%" height="100%" filter="url(#arc-paper-grain)"/></svg>
+    <section class="closing-cta">
+      <h2 class="sec-h2">Penasaran sama hal sepele lainnya?</h2>
+      <p class="sec-p">
+        Ikuti cerita data terbaru di @databyarc, atau kirim ide topik dan koreksi angka lewat email kami kapan saja.
+      </p>
+      <div class="closing-btns">
+        <a class="btn-primary" href="https://www.threads.net/@databyarc" target="_blank" rel="noopener noreferrer">
+          <span>Ikuti @databyarc di Threads</span>
+          <svg class="ico" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 5h5v5M10 14L19 5M18 13v5a1.5 1.5 0 0 1-1.5 1.5H6.5A1.5 1.5 0 0 1 5 18V7.5A1.5 1.5 0 0 1 6.5 6H11" stroke="#10161F" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+        </a>
+        <a class="hero-sublink" href="mailto:hello@databyarc.com">
+          <svg class="ico" width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5.5" width="17" height="13" rx="2" stroke="currentColor" stroke-width="2" fill="none"/><path d="M4.5 7l7.5 6 7.5-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+          <span>hello@databyarc.com</span>
+        </a>
+      </div>
+    </section>
+
+    
+    <div class="footer-scene" aria-hidden="true">
+      <svg class="scene-svg" viewBox="0 0 1440 276" preserveAspectRatio="xMidYMax slice" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#F5EFE2" stop-opacity="0"/>
+            <stop offset="38%" stop-color="#EEE7D9" stop-opacity="0.76"/>
+            <stop offset="76%" stop-color="#DCE4EF" stop-opacity="0.96"/>
+            <stop offset="100%" stop-color="#C8D5E6" stop-opacity="1"/>
+          </linearGradient>
+          <radialGradient id="sunsetGlow" cx="55%" cy="66%" r="34%">
+            <stop offset="0%" stop-color="#F2B33D" stop-opacity="0.34"/>
+            <stop offset="48%" stop-color="#FF6B57" stop-opacity="0.11"/>
+            <stop offset="100%" stop-color="#F2B33D" stop-opacity="0"/>
+          </radialGradient>
+          <linearGradient id="beamGrad" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0%" stop-color="#F2B33D" stop-opacity="0.34"/>
+            <stop offset="100%" stop-color="#F2B33D" stop-opacity="0"/>
+          </linearGradient>
+          <linearGradient id="waterGrad" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#273952"/>
+            <stop offset="42%" stop-color="#1A283A"/>
+            <stop offset="82%" stop-color="#121A25"/>
+            <stop offset="100%" stop-color="#10161F"/>
+          </linearGradient>
+          <linearGradient id="reflectMask" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.50"/>
+            <stop offset="68%" stop-color="#FFFFFF" stop-opacity="0.18"/>
+            <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+          </linearGradient>
+          <clipPath id="waterClip">
+            <rect x="0" y="186" width="1440" height="80"/>
+          </clipPath>
+          <mask id="fadeReflect">
+            <rect x="0" y="186" width="1440" height="72" fill="url(#reflectMask)"/>
+          </mask>
+        </defs>
+
+        <!-- Langit senja hangat ke biru malam kalem -->
+        <rect x="0" y="0" width="1440" height="276" fill="url(#skyGrad)"/>
+        <rect x="0" y="0" width="1440" height="210" fill="url(#sunsetGlow)"/>
+
+        <!-- Bulan sabit, bintang tipis & 2 burung siluet jauh -->
+        <g>
+          <path d="M976 48a13.5 13.5 0 1 0 16.5 16.8 11 11 0 1 1-16.5-16.8z" fill="#F2B33D" opacity="0.90"/>
+          <circle cx="242" cy="58" r="2.2" fill="#8C9BB0" opacity="0.7"/>
+          <circle cx="330" cy="42" r="1.6" fill="#8C9BB0" opacity="0.55"/>
+          <circle cx="514" cy="46" r="1.8" fill="#8C9BB0" opacity="0.65"/>
+          <circle cx="918" cy="42" r="1.7" fill="#8C9BB0" opacity="0.65"/>
+          <circle cx="1062" cy="60" r="2.1" fill="#F2B33D" opacity="0.72"/>
+          <circle cx="1186" cy="48" r="1.8" fill="#8C9BB0" opacity="0.65"/>
+          <path d="M1088 84 q5-5 10 0 q5-5 10 0" fill="none" stroke="#6F829B" stroke-width="1.6" stroke-linecap="round"/>
+          <path d="M1110 96 q4-4 8 0 q4-4 8 0" fill="none" stroke="#6F829B" stroke-width="1.4" stroke-linecap="round" opacity="0.75"/>
+        </g>
+
+        <!-- Awan lembut bergaya editorial -->
+        <g fill="#FFFFFF" opacity="0.82">
+          <rect x="195" y="80" width="88" height="15" rx="7.5"/>
+          <rect x="220" y="70" width="44" height="13" rx="6.5"/>
+          <rect x="466" y="70" width="76" height="13" rx="6.5"/>
+          <rect x="488" y="61" width="38" height="12" rx="6"/>
+          <rect x="1010" y="74" width="96" height="15" rx="7.5"/>
+          <rect x="1038" y="64" width="48" height="13" rx="6.5"/>
+        </g>
+
+        <!-- Cakrawala bukit data landai di kejauhan -->
+        <path d="M0 174 Q180 138 360 160 T740 148 T1120 162 T1440 138 L1440 206 L0 206 Z" fill="#C4D1E2" opacity="0.72"/>
+        <path d="M0 184 Q240 162 480 176 T960 160 T1440 176 L1440 208 L0 208 Z" fill="#9FB1C7" opacity="0.78"/>
+
+        <!-- Pulau kecil jauh kiri & kanan (panorama desktop seperti nuansa tenang Navraa) -->
+        <g opacity="0.92">
+          <path d="M126 186 Q165 158 205 162 Q242 165 268 186 Z" fill="#5D738E"/>
+          <rect x="178" y="166" width="12" height="10" rx="1.5" fill="#F3EDE2"/>
+          <path d="M175 167 L184 160 L193 167 Z" fill="#FF6B57"/>
+        </g>
+        <g opacity="0.92">
+          <path d="M1170 186 Q1210 154 1248 164 Q1278 148 1314 186 Z" fill="#5D738E"/>
+          <path d="M1268 158 L1278 148 L1288 158 Z" fill="#E6EEF7"/>
+          <line x1="1278" y1="148" x2="1278" y2="136" stroke="#36485F" stroke-width="1.6"/>
+          <path d="M1278 136 L1290 140 L1278 144 Z" fill="#FF6B57"/>
+        </g>
+
+        <!-- Pulau Data Utama + 3 Batang Chart + Rumah Studi + Menara Suar (x=622..958) -->
+        <g id="main-island" transform="translate(612, 86)">
+          <!-- Bukit pulau 2 lapis -->
+          <path d="M16 100 Q92 70 186 72 Q284 74 344 100 Z" fill="#283A50"/>
+          <path d="M46 100 Q124 80 202 82 Q272 84 318 100 Z" fill="#3B516C"/>
+          <!-- Bukit pasir hangat di kaki pulau -->
+          <path d="M30 100 Q88 89 156 95 Q220 90 318 100 Z" fill="#D5B67C" opacity="0.65"/>
+
+          <!-- Pohon siluet kalem sisi kiri pulau -->
+          <rect x="52" y="74" width="4.5" height="16" rx="2" fill="#233245"/>
+          <circle cx="54.2" cy="68" r="11" fill="#3C586E"/>
+          <circle cx="65" cy="74" r="8" fill="#4B6A82"/>
+
+          <!-- Tiga batang chart arsitektural khas Data by Arc -->
+          <rect x="82" y="64" width="18" height="27" rx="3" fill="#4D6480"/>
+          <rect x="106" y="51" width="18" height="40" rx="3" fill="#394E69"/>
+          <rect x="130" y="36" width="18" height="55" rx="3" fill="#F2B33D"/>
+          <!-- Jendela cahaya hangat pada batang chart -->
+          <rect x="135" y="44" width="8" height="6" rx="1.5" fill="#FFF8E6"/>
+          <rect x="135" y="56" width="8" height="6" rx="1.5" fill="#FFF8E6"/>
+          <rect x="111" y="59" width="8" height="6" rx="1.5" fill="#F3EDE2" opacity="0.8"/>
+
+          <!-- Rumah studi kecil Data by Arc -->
+          <rect x="164" y="57" width="48" height="32" rx="3" fill="#F3EDE2"/>
+          <path d="M157 59 L188 37 L219 59 Z" fill="#FF6B57"/>
+          <rect x="179" y="70" width="14" height="19" rx="2" fill="#182230"/>
+          <rect x="197" y="65" width="9" height="9" rx="1.5" fill="#F2B33D"/>
+          <line x1="201.5" y1="65" x2="201.5" y2="74" stroke="#182230" stroke-width="1"/>
+          <line x1="197" y1="69.5" x2="206" y2="69.5" stroke="#182230" stroke-width="1"/>
+
+          <!-- Menara suar data dengan lentera amber berpendar -->
+          <polygon points="234,88 242,24 264,24 272,88" fill="#F3EDE2"/>
+          <polygon points="237,70 269,70 267,56 239,56" fill="#FF6B57"/>
+          <polygon points="240,44 266,44 264,32 242,32" fill="#FF6B57"/>
+          <rect x="238" y="20" width="30" height="6" rx="2" fill="#182230"/>
+          <rect x="244" y="8" width="18" height="13" rx="3" fill="#F2B33D"/>
+          <path d="M240 10 L253 -1 L266 10 Z" fill="#FF6B57"/>
+          <circle cx="253" cy="14" r="14" fill="#F2B33D" opacity="0.22"/>
+          <!-- Berkas sorot cahaya lentera lembut -->
+          <polygon points="262,14 378,-8 378,38" fill="url(#beamGrad)"/>
+
+          <!-- Tiang bendera kecil amber di kanan pulau -->
+          <line x1="296" y1="88" x2="296" y2="62" stroke="#1E2C3E" stroke-width="2.4" stroke-linecap="round"/>
+          <path d="M296 63 L314 68 L296 74 Z" fill="#F2B33D"/>
+        </g>
+
+        <!-- Permukaan air malam yang menyatu mulus ke bidang gelap footer #10161F -->
+        <rect x="0" y="186" width="1440" height="90" fill="url(#waterGrad)"/>
+
+        <!-- Refleksi terbalik tenang dari pulau data & menara suar di permukaan air -->
+        <g clip-path="url(#waterClip)" mask="url(#fadeReflect)">
+          <g transform="translate(612, 286) scale(1, -0.52)">
+            <path d="M16 100 Q92 70 186 72 Q284 74 344 100 Z" fill="#3B516C"/>
+            <rect x="82" y="64" width="18" height="27" rx="3" fill="#637E9F"/>
+            <rect x="106" y="51" width="18" height="40" rx="3" fill="#4D6685"/>
+            <rect x="130" y="36" width="18" height="55" rx="3" fill="#F2B33D"/>
+            <rect x="164" y="57" width="48" height="32" rx="3" fill="#F3EDE2"/>
+            <path d="M157 59 L188 37 L219 59 Z" fill="#FF6B57"/>
+            <polygon points="234,88 242,24 264,24 272,88" fill="#F3EDE2"/>
+            <polygon points="237,70 269,70 267,56 239,56" fill="#FF6B57"/>
+            <rect x="244" y="8" width="18" height="13" rx="3" fill="#F2B33D"/>
+          </g>
+        </g>
+
+        <!-- Garis cakrawala & riak air tipis tenang -->
+        <line x1="0" y1="186.5" x2="1440" y2="186.5" stroke="#536B88" stroke-width="1.2" opacity="0.65"/>
+        <path d="M0 198 Q180 195 360 198 T720 198 T1080 198 T1440 198" fill="none" stroke="#6E86A3" stroke-width="1" opacity="0.22"/>
+        <rect x="732" y="201" width="118" height="3" rx="1.5" fill="#F2B33D" opacity="0.28"/>
+        <rect x="758" y="210" width="74" height="2.6" rx="1.3" fill="#F2B33D" opacity="0.20"/>
+        <rect x="776" y="219" width="38" height="2.2" rx="1.1" fill="#F2B33D" opacity="0.14"/>
+        <rect x="228" y="205" width="76" height="2.2" rx="1.1" fill="#9AA6B5" opacity="0.18"/>
+        <rect x="1084" y="203" width="92" height="2.2" rx="1.1" fill="#9AA6B5" opacity="0.18"/>
+
+        <!-- Dermaga kayu & Maskot Kucing Arc duduk santai (zona aman x=446..568 untuk desktop & mobile) -->
+        <g id="arc-pier">
+          <!-- Tiang dermaga & pantulan air -->
+          <rect x="464" y="191" width="9" height="40" rx="2" fill="#1C293B"/>
+          <rect x="542" y="191" width="9" height="40" rx="2" fill="#1C293B"/>
+          <rect x="454" y="204" width="108" height="2.5" rx="1.2" fill="#9AA6B5" opacity="0.16"/>
+          <!-- Papan dermaga -->
+          <rect x="444" y="182" width="128" height="11" rx="4" fill="#2A384B"/>
+          <rect x="451" y="180" width="114" height="3.5" rx="1.8" fill="#F2B33D"/>
+          <!-- Maskot Arc 1:1 (viewBox 400x400), duduk tepat di papan y=180 dengan ekor menjuntai -->
+          <image href="assets/mascot/light/cat-duduk.svg" x="449" y="88" width="118" height="118"/>
+        </g>
+
+        <!-- Gelombang lembut transisi mulus ke bidang gelap footer #10161F -->
+        <path d="M0 246 Q240 236 480 246 T960 245 T1440 242 L1440 276 L0 276 Z" fill="#10161F"/>
+        <path d="M0 246 Q240 236 480 246 T960 245 T1440 242" fill="none" stroke="#26364B" stroke-width="1.2" opacity="0.65"/>
+      </svg>
+    </div>
+    
+  </div>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-col brand-col">
+        <a class="foot-brand" href="#atas">
+          <span class="brand-bars" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span>Data by Arc</span>
+        </a>
+        <p class="foot-tagline">
+          Hal sepele sehari-hari, dijawab pakai data resmi. Ringkas, jujur pada sumbernya, dan 100% non-politik.
+        </p>
+        <a class="foot-mail" href="mailto:hello@databyarc.com">
+          <svg class="ico" width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5.5" width="17" height="13" rx="2" stroke="#F2B33D" stroke-width="2" fill="none"/><path d="M4.5 7l7.5 6 7.5-6" stroke="#F2B33D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+          <span>hello@databyarc.com</span>
+        </a>
+      </div>
+
+      <div class="foot-col">
+        <h4>Jelajahi</h4>
+        <ul>
+          <li><a href="#demo">Cara kerja</a></li>
+          <li><a href="#cerita">Cerita kami</a></li>
+          <li><a href="#galeri">Karya pilihan</a></li>
+          <li><a href="#prinsip">Yang tidak berubah</a></li>
+        </ul>
+      </div>
+
+      <div class="foot-col">
+        <h4>Kanal Resmi</h4>
+        <ul>
+          <li><a href="https://www.threads.net/@databyarc" target="_blank" rel="noopener noreferrer">Threads <svg class="ico" width="13" height="13" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 5h5v5M10 14L19 5M18 13v5a1.5 1.5 0 0 1-1.5 1.5H6.5A1.5 1.5 0 0 1 5 18V7.5A1.5 1.5 0 0 1 6.5 6H11" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg></a></li>
+          <li><a href="https://www.instagram.com/databyarc/" target="_blank" rel="noopener noreferrer">Instagram <svg class="ico" width="13" height="13" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 5h5v5M10 14L19 5M18 13v5a1.5 1.5 0 0 1-1.5 1.5H6.5A1.5 1.5 0 0 1 5 18V7.5A1.5 1.5 0 0 1 6.5 6H11" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg></a></li>
+          <li><a href="https://www.facebook.com/1526385817215158" target="_blank" rel="noopener noreferrer">Facebook Page <svg class="ico" width="13" height="13" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 5h5v5M10 14L19 5M18 13v5a1.5 1.5 0 0 1-1.5 1.5H6.5A1.5 1.5 0 0 1 5 18V7.5A1.5 1.5 0 0 1 6.5 6H11" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg></a></li>
+        </ul>
+      </div>
+
+      <div class="foot-col corr-col">
+        <h4>Korespondensi</h4>
+        <ul>
+          <li><a href="mailto:hello@databyarc.com?subject=Usul%20Topik%20Data%20by%20Arc">Usul topik data</a></li>
+          <li><a href="mailto:hello@databyarc.com?subject=Koreksi%20Data%20by%20Arc">Koreksi angka</a></li>
+          <li><a href="#prinsip">Standar data &le; 2 tahun</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="foot-bottom">
+      <div>&copy; 2026 Data by Arc. Seluruh angka merujuk pada publikasi resmi yang dapat diperiksa ulang.</div>
+      <div class="mono">databyarc.com · 100% Non-Politik</div>
+    </div>
+  </div>
+</footer>
+
+<script>
+(() => {
+  const CASES = [{"id": "qris", "chip": "Dompet & QRIS", "tab_label": "Jajan Rp5.000 Scan QRIS", "steps": [{"kicker": "Langkah 1 · Hal Sepele", "title": "Dompet makin jarang dibuka saat jajan harian.", "body": "Beli gorengan, parkir, atau es teh Rp5.000 pun sekarang refleks angkat HP. Benarkah uang tunai mulai ditinggalkan, atau cuma terasa di kota besar saja?", "metric_label": "Pertanyaan pemicu", "metric_value": "Rp5.000", "metric_note": "Nominal receh yang dulu hampir selalu pakai uang tunai", "bars": [{"label": "Refleks buka HP", "pct": 78, "val": "Makin umum", "tone": "amb"}, {"label": "Siapkan uang pas", "pct": 38, "val": "Makin jarang", "tone": "slate"}], "mascot": "assets/mascot/light/cat-mikir.svg", "mascot_alt": "Maskot Arc sedang berpikir", "sources": []}, {"kicker": "Langkah 2 · Angka Resmi", "title": "802 kali scan setiap detik sepanjang paruh pertama 2026.", "body": "Bank Indonesia mencatat 12,55 miliar transaksi QRIS pada Semester I 2026 (+100,12% tahunan) senilai Rp600,69 triliun, dengan rata-rata cuma Rp47.864 per transaksi. Per Oktober 2026, penggunanya mencapai 71,91 juta dan merchant tembus 51,31 juta.", "metric_label": "Kecepatan rata-rata (Sem I 2026)", "metric_value": "802 / dtk", "metric_note": "12,55 miliar transaksi · rata-rata Rp47.864 per scan", "bars": [{"label": "Volume Sem I 2026", "pct": 100, "val": "12,55 M (+100,1%)", "tone": "amb"}, {"label": "Pengguna Okt 2026", "pct": 72, "val": "71,91 juta", "tone": "ink"}, {"label": "Merchant Okt 2026", "pct": 52, "val": "51,31 juta", "tone": "cor"}], "mascot": "assets/mascot/light/cat-jelasin.svg", "mascot_alt": "Maskot Arc menjelaskan data resmi", "sources": [{"label": "Siaran Pers BI No. 28/190/DKom (2026)", "url": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2819026.aspx"}, {"label": "Bank Indonesia via CNBC Indonesia (Nov 2026)", "url": "https://www.cnbcindonesia.com/market/20261118145328-17-786336/bi-transaksi-qris-melonjak-70-pengguna-tembus-719-juta"}]}, {"kicker": "Langkah 3 · Insight", "title": "Bukan soal belanja besar, melainkan transaksi mikro harian.", "body": "Rata-rata nilai di bawah Rp50 ribu membuktikan QRIS tumbuh dari jajan sehari-hari, didukung ketentuan MDR 0% untuk Usaha Mikro sampai Rp500.000. Pertumbuhan uang tunai melambat, walau BI tetap menjaga pasokan tunai untuk wilayah kepulauan dan 3T.", "metric_label": "Inti temuan", "metric_value": "Rp47.864", "metric_note": "Rata-rata transaksi mikro · MDR 0% untuk UMI <= Rp500rb", "bars": [{"label": "Rata-rata nilai scan", "pct": 48, "val": "Rp47.864", "tone": "amb"}, {"label": "Batas MDR 0% UMI", "pct": 100, "val": "<= Rp500.000", "tone": "ink"}], "mascot": "assets/mascot/light/cat-rayakan.svg", "mascot_alt": "Maskot Arc merayakan temuan data", "sources": [{"label": "Ketentuan MDR QRIS, Cerita BI (Okt 2026)", "url": "https://www.bi.go.id/id/publikasi/ruang-media/cerita-bi/Pages/mdr-qris.aspx"}, {"label": "Bank Indonesia via Kontan (Sep 2026)", "url": "https://keuangan.kontan.co.id/news/bi-sebut-pengguna-qris-tumbuh-uang-tunai-melambat"}]}]}, {"id": "kopi", "chip": "Kopi & Jajan", "tab_label": "Kopi Susu Kedai vs Sachet", "steps": [{"kicker": "Langkah 1 · Hal Sepele", "title": "Kedai kopi ada di tiap sudut, tapi siapa pemenang aslinya?", "body": "Linimasa penuh gelas es kopi susu Rp20 ribuan. Namun kalau dihitung satu Indonesia, benarkah konsumsi kopi harian kita memang dikuasai kedai?", "metric_label": "Dua kubu harian", "metric_value": "Kedai vs Sachet", "metric_note": "Perbandingan kebiasaan ngopi harian di Indonesia", "bars": [{"label": "Es kopi susu kedai", "pct": 58, "val": "Ramai di linimasa", "tone": "cor"}, {"label": "Kopi susu sachet", "pct": 82, "val": "Ada di tiap warung", "tone": "amb"}], "mascot": "assets/mascot/light/cat-mikir.svg", "mascot_alt": "Maskot Arc sedang berpikir", "sources": []}, {"kicker": "Langkah 2 · Angka Resmi", "title": "53% masih pilih kopi susu instan, hampir dua kali lipat kedai.", "body": "Survei Jakpat (April 2025, n=877) mencatat 53% responden memilih kopi susu instan, jauh di atas es kopi susu kedai (28%). Di sisi volume, USDA FAS (Mei 2026) memperkirakan konsumsi kopi domestik Indonesia 2025/26 sebesar 288.600 ton.", "metric_label": "Konsumsi kopi domestik 2025/26", "metric_value": "288.600 ton", "metric_note": "USDA FAS Mei 2026 · 53% kopi susu instan vs 28% kedai", "bars": [{"label": "Kopi susu instan", "pct": 100, "val": "53%", "tone": "amb"}, {"label": "Kopi hitam instan", "pct": 81, "val": "43%", "tone": "ink"}, {"label": "Es kopi susu kedai", "pct": 53, "val": "28%", "tone": "cor"}], "mascot": "assets/mascot/light/cat-jelasin.svg", "mascot_alt": "Maskot Arc menjelaskan data kopi", "sources": [{"label": "USDA FAS Indonesia Coffee Annual (Mei 2026)", "url": "https://www.fas.usda.gov/data/gain-report/2026/05/Coffee%20Annual_Jakarta_Indonesia_ID2026-0021.pdf"}, {"label": "Jakpat via GoodStats (Jul 2025, survei Apr 2025)", "url": "https://data.goodstats.id/statistic/publik-ri-lebih-suka-kopi-instan-I3xhl"}]}, {"kicker": "Langkah 3 · Insight", "title": "Kedai menang perhatian, sachet tetap pegang volume harian.", "body": "Gelas kafe paling sering difoto sehingga terasa mendominasi. Kenyataannya, tulang punggung ngopi rutin masyarakat masih seduhan instan, dan 33% Gen Z justru paling sering ngopi pukul 18.01-21.00, melampaui jam pagi (26%).", "metric_label": "Jam ngopi favorit Gen Z", "metric_value": "18.01-21.00", "metric_note": "33% pilih malam hari, melampaui pagi 06.01-09.00 (26%)", "bars": [{"label": "Malam (18.01-21.00)", "pct": 100, "val": "33% Gen Z", "tone": "amb"}, {"label": "Pagi (06.01-09.00)", "pct": 79, "val": "26% Gen Z", "tone": "ink"}], "mascot": "assets/mascot/light/cat-rayakan.svg", "mascot_alt": "Maskot Arc merayakan insight", "sources": [{"label": "Jakpat: Kopi Susu Instan Masih Juara (Apr 2025)", "url": "https://jakpat.net/info/kopi-susu-instan-masih-juara/"}, {"label": "Jakpat via GoodStats (Jan 2025)", "url": "https://data.goodstats.id/statistic/mayoritas-gen-z-minum-kopi-saat-senja-ArpHD"}]}]}, {"id": "mie", "chip": "Mie & Pangan", "tab_label": "Mie Instan #2 Dunia", "steps": [{"kicker": "Langkah 1 · Hal Sepele", "title": "Negara lumbung beras, tapi stok mie instan tak pernah absen.", "body": "Hampir setiap dapur punya cadangan mie instan untuk hujan malam atau tanggal tua. Sebesar apa sebenarnya porsi Indonesia dibanding negara lain di dunia?", "metric_label": "Kebiasaan dapur RI", "metric_value": "81% publik", "metric_note": "Sering mengonsumsi mie instan (Survei Jakpat, Sep 2025)", "bars": [{"label": "Sering makan mie instan", "pct": 81, "val": "81%", "tone": "amb"}, {"label": "Lainnya / jarang", "pct": 19, "val": "19%", "tone": "slate"}], "mascot": "assets/mascot/light/cat-mikir.svg", "mascot_alt": "Maskot Arc sedang berpikir", "sources": [{"label": "Jakpat via GoodStats (Sep 2025)", "url": "https://data.goodstats.id/statistic/81-publik-indonesia-sering-makan-mi-instan-CMzrO"}]}, {"kicker": "Langkah 2 · Angka Resmi", "title": "14,54 miliar porsi setahun: hampir 1 dari 8 bungkus dunia.", "body": "Data WINA 2025 (rilis Agustus 2026) menempatkan Indonesia di peringkat #2 dunia dengan 14,54 miliar porsi, atau 11,71% dari 124,21 miliar porsi global. Dibagi 284,44 juta penduduk (BPS 2025), rata-ratanya sekitar 51 bungkus per jiwa per tahun.", "metric_label": "Permintaan mie instan RI 2025", "metric_value": "14,54 miliar", "metric_note": "Peringkat #2 dunia (WINA 2025) · ~51 bungkus/jiwa/tahun", "bars": [{"label": "#1 Tiongkok & HK", "pct": 100, "val": "43,27 M", "tone": "ink"}, {"label": "#2 Indonesia", "pct": 34, "val": "14,54 M", "tone": "amb"}, {"label": "#3 India", "pct": 22, "val": "9,60 M", "tone": "slate"}, {"label": "#4 Vietnam", "pct": 19, "val": "8,23 M", "tone": "slate"}], "mascot": "assets/mascot/light/cat-jelasin.svg", "mascot_alt": "Maskot Arc menjelaskan data mie instan", "sources": [{"label": "WINA via @Press (rilis Agt 2026, data 2025)", "url": "https://en.atpress.com/news/621213"}, {"label": "BPS Penduduk 2025 via GoodStats (Mar 2026)", "url": "https://data.goodstats.id/statistic/tren-jumlah-penduduk-indonesia-2016-2025-GCquC"}]}, {"kicker": "Langkah 3 · Insight", "title": "Bukan pengganti nasi, melainkan cadangan praktis di dapur.", "body": "Produksi beras Indonesia 2025 justru naik +13,29% menjadi 34,69 juta ton (Kementan/BPS, Februari 2026). Artinya, nasi tetap utama sementara mie instan mengisi ruang kepraktisan saat kamu butuh makanan hangat dalam hitungan menit.", "metric_label": "Produksi beras RI 2025", "metric_value": "34,69 jt ton", "metric_note": "Naik +13,29% tahunan · beras dan mie jalan beriringan", "bars": [{"label": "Pertumbuhan produksi beras 2025", "pct": 100, "val": "+13,29%", "tone": "amb"}, {"label": "Publik sering makan mie instan", "pct": 81, "val": "81%", "tone": "ink"}], "mascot": "assets/mascot/light/cat-rayakan.svg", "mascot_alt": "Maskot Arc merayakan temuan", "sources": [{"label": "Kementerian Pertanian RI / BPS (Feb 2026)", "url": "https://pertanian.go.id/news/view/7517"}, {"label": "Jakpat via GoodStats (Sep 2025)", "url": "https://data.goodstats.id/statistic/81-publik-indonesia-sering-makan-mi-instan-CMzrO"}]}]}];
+  const EXT_ICO = '<svg class="ico" width="12" height="12" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 5h5v5M10 14L19 5M18 13v5a1.5 1.5 0 0 1-1.5 1.5H6.5A1.5 1.5 0 0 1 5 18V7.5A1.5 1.5 0 0 1 6.5 6H11" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>';
+  let topicIdx = 0;
+  let stepIdx = 0;
+
+  const topicBtns = document.querySelectorAll('.demo-tab');
+  const stepBtns = document.querySelectorAll('.step-pill');
+  const rangeEl = document.getElementById('step-range');
+  const counterEl = document.getElementById('step-counter');
+  const kickerEl = document.getElementById('d-kicker');
+  const titleEl = document.getElementById('d-title');
+  const bodyEl = document.getElementById('d-body');
+  const sourcesEl = document.getElementById('d-sources');
+  const mlabelEl = document.getElementById('d-mlabel');
+  const mvalEl = document.getElementById('d-mval');
+  const mnoteEl = document.getElementById('d-mnote');
+  const catEl = document.getElementById('d-cat');
+  const barsEl = document.getElementById('d-bars');
+  const progEl = document.getElementById('d-prog');
+  const prevBtn = document.getElementById('btn-prev');
+  const nextBtn = document.getElementById('btn-next');
+  const nextLabelEl = document.getElementById('btn-next-label');
+
+  const STEP_NAMES = ['Hal Sepele', 'Angka Resmi', 'Insight'];
+  const NEXT_LABELS = ['Lihat Angka Resmi', 'Lihat Insight', 'Ulang ke Langkah 1'];
+
+  function paintRangeTrack(idx) {
+    const pct = (idx / 2) * 100;
+    rangeEl.style.background = `linear-gradient(90deg, #F2B33D 0%, #F2B33D ${pct}%, #E6ECF4 ${pct}%, #E6ECF4 100%)`;
+  }
+
+  function renderDemo() {
+    const curCase = CASES[topicIdx];
+    const st = curCase.steps[stepIdx];
+
+    topicBtns.forEach((b, idx) => {
+      const active = idx === topicIdx;
+      b.classList.toggle('active', active);
+      b.setAttribute('aria-selected', String(active));
+    });
+    stepBtns.forEach((b, idx) => {
+      const active = idx === stepIdx;
+      b.classList.toggle('active', active);
+      b.setAttribute('aria-selected', String(active));
+    });
+
+    rangeEl.value = String(stepIdx);
+    paintRangeTrack(stepIdx);
+    counterEl.textContent = (stepIdx + 1) + ' / 3';
+    kickerEl.textContent = st.kicker;
+    titleEl.textContent = st.title;
+    bodyEl.textContent = st.body;
+    mlabelEl.textContent = st.metric_label;
+    mvalEl.textContent = st.metric_value;
+    mnoteEl.textContent = st.metric_note;
+    catEl.src = st.mascot;
+    catEl.alt = st.mascot_alt;
+
+    sourcesEl.innerHTML = '';
+    st.sources.forEach(s => {
+      const a = document.createElement('a');
+      a.className = 'src-chip';
+      a.href = s.url;
+      a.target = '_blank';
+      a.rel = 'noopener noreferrer';
+      a.innerHTML = '<span>Sumber: ' + s.label + '</span>' + EXT_ICO;
+      sourcesEl.appendChild(a);
+    });
+
+    barsEl.innerHTML = '';
+    st.bars.forEach(bar => {
+      const row = document.createElement('div');
+      row.className = 'vbar-row';
+      row.innerHTML =
+        '<div class="vbar-meta"><span>' + bar.label + '</span><span class="vbar-val">' + bar.val + '</span></div>' +
+        '<div class="vbar-track"><div class="vbar-fill ' + bar.tone + '" style="width:' + bar.pct + '%"></div></div>';
+      barsEl.appendChild(row);
+    });
+
+    prevBtn.disabled = stepIdx === 0;
+    nextLabelEl.textContent = NEXT_LABELS[stepIdx];
+    progEl.textContent = 'Langkah ' + (stepIdx + 1) + ' dari 3 · ' + STEP_NAMES[stepIdx];
+  }
+
+  topicBtns.forEach((b, idx) => {
+    b.addEventListener('click', () => {
+      topicIdx = idx;
+      stepIdx = 0;
+      renderDemo();
+    });
+  });
+
+  stepBtns.forEach((b, idx) => {
+    b.addEventListener('click', () => {
+      stepIdx = idx;
+      renderDemo();
+    });
+  });
+
+  rangeEl.addEventListener('input', () => {
+    stepIdx = Number(rangeEl.value);
+    renderDemo();
+  });
+  rangeEl.addEventListener('change', () => {
+    stepIdx = Number(rangeEl.value);
+    renderDemo();
+  });
+
+  prevBtn.addEventListener('click', () => {
+    if (stepIdx > 0) {
+      stepIdx -= 1;
+      renderDemo();
+    }
+  });
+
+  nextBtn.addEventListener('click', () => {
+    stepIdx = (stepIdx + 1) % 3;
+    renderDemo();
+  });
+
+  document.querySelectorAll('[data-jump-demo]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const targetId = btn.dataset.jumpDemo;
+      const idx = CASES.findIndex(c => c.id === targetId);
+      if (idx >= 0) {
+        topicIdx = idx;
+        stepIdx = 1;
+        renderDemo();
+      }
+      document.getElementById('demo').scrollIntoView({ behavior: 'smooth' });
+    });
+  });
+
+  const filterBtns = document.querySelectorAll('.filter-btn');
+  const cards = document.querySelectorAll('.work-card');
+  filterBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      const f = btn.dataset.filter;
+      filterBtns.forEach(b => {
+        const active = b === btn;
+        b.classList.toggle('active', active);
+        b.setAttribute('aria-pressed', String(active));
+      });
+      cards.forEach(c => {
+        c.classList.toggle('hidden', f !== 'all' && c.dataset.kind !== f);
+      });
+    });
+  });
+
+  // Mini-loop 3 frame asli & switcher manual untuk galeri (jeda saat hover/fokus/reduced-motion)
+  const reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const cardLoops = [];
+  cards.forEach((card, cardIdx) => {
+    const imgs = [...card.querySelectorAll('.loop-img')];
+    const dots = [...card.querySelectorAll('.stage-dot')];
+    const bars = [...card.querySelectorAll('.reel-bar')];
+    const countEl = card.querySelector('.stage-count');
+    const trigger = card.querySelector('[data-loop-trigger]');
+    let frameIdx = 0;
+    let paused = false;
+    let inView = false;
+
+    function setFrame(nextIdx) {
+      frameIdx = ((nextIdx % imgs.length) + imgs.length) % imgs.length;
+      card.dataset.frame = String(frameIdx);
+      imgs.forEach((img, i) => img.classList.toggle('is-active', i === frameIdx));
+      dots.forEach((dot, i) => {
+        const active = i === frameIdx;
+        dot.classList.toggle('is-active', active);
+        dot.setAttribute('aria-pressed', String(active));
+      });
+      bars.forEach((bar, i) => {
+        bar.classList.toggle('is-done', i < frameIdx);
+        bar.classList.toggle('is-active', i === frameIdx);
+      });
+      if (countEl) countEl.textContent = (frameIdx + 1) + '/' + imgs.length;
+    }
+
+    dots.forEach((dot, i) => {
+      dot.addEventListener('click', (e) => {
+        e.stopPropagation();
+        setFrame(i);
+      });
+    });
+    if (trigger) {
+      trigger.addEventListener('click', () => setFrame(frameIdx + 1));
+      trigger.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          setFrame(frameIdx + 1);
+        }
+      });
+    }
+
+    card.addEventListener('mouseenter', () => { paused = true; });
+    card.addEventListener('mouseleave', () => { paused = false; });
+    card.addEventListener('focusin', () => { paused = true; });
+    card.addEventListener('focusout', (e) => {
+      if (!card.contains(e.relatedTarget)) paused = false;
+    });
+
+    cardLoops.push({
+      card,
+      setInView: (v) => { inView = v; },
+      tick: () => {
+        if (!paused && inView && !card.classList.contains('hidden')) {
+          setFrame(frameIdx + 1);
+        }
+      },
+      delay: 3400 + (cardIdx % 3) * 550,
+    });
+  });
+
+  if (!reduceMotion && cardLoops.length) {
+    if ('IntersectionObserver' in window) {
+      const io = new IntersectionObserver((entries) => {
+        entries.forEach(ent => {
+          const item = cardLoops.find(x => x.card === ent.target);
+          if (item) item.setInView(ent.isIntersecting);
+        });
+      }, { threshold: 0.2 });
+      cardLoops.forEach(item => io.observe(item.card));
+    } else {
+      cardLoops.forEach(item => item.setInView(true));
+    }
+    cardLoops.forEach((item, idx) => {
+      setTimeout(() => {
+        setInterval(() => item.tick(), item.delay);
+      }, 900 + idx * 350);
+    });
+  }
+
+  const socialBtn = document.getElementById('social-btn');
+  const socialDd = document.getElementById('social-dd');
+  socialBtn.addEventListener('click', (e) => {
+    e.stopPropagation();
+    const open = socialDd.classList.toggle('open');
+    socialBtn.setAttribute('aria-expanded', String(open));
+  });
+  document.addEventListener('click', (e) => {
+    if (!socialDd.contains(e.target) && e.target !== socialBtn) {
+      socialDd.classList.remove('open');
+      socialBtn.setAttribute('aria-expanded', 'false');
+    }
+  });
+
+  renderDemo();
+})();
+</script>
+</body>
+</html>
