@@ -6,7 +6,7 @@
     <atom:link href="https://databyarc.com/rss.xml" rel="self" type="application/rss+xml"/>
     <description>Hal sepele sehari-hari di Indonesia, dijawab pakai data resmi. Ringkas, netral, dan lengkap dengan tautan sumber resmi.</description>
     <language>id</language>
-    <lastBuildDate>Mon, 14 Dec 2026 04:30:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 01:45:00 +0000</lastBuildDate>
     <item>
       <title>Jajan Rp5.000 Scan QRIS: 802 Kali per Detik</title>
       <link>https://databyarc.com/cerita/qris-vs-tunai/</link>
@@ -54,6 +54,62 @@
       <pubDate>Mon, 14 Dec 2026 04:25:00 +0000</pubDate>
       <category>Liburan &amp; Anggaran</category>
       <description>Data BPS 2025-2026 menunjukkan rata-rata pengeluaran wisnus Rp2,44 juta per perjalanan. Akomodasi (21,43%) dan makan-minum (19,68%) mencapai 41,11%, atau 2,24x ongkos angkutan.</description>
+    </item>
+    <item>
+      <title>Gratis Ongkir Rp0, tapi Total Belanja Malah Naik?</title>
+      <link>https://databyarc.com/cerita/gratis-ongkir/</link>
+      <guid isPermaLink="true">https://databyarc.com/cerita/gratis-ongkir/</guid>
+      <pubDate>Sun, 20 Dec 2026 01:10:00 +0000</pubDate>
+      <category>Belanja &amp; Ongkir</category>
+      <description>Data Jakpat 2021, Kredivo-KIC 2022-2023, dan BPS 2023: 66% konsumen RI mengejar gratis ongkir, transaksi tanggal kembar naik 2-5x, dan 75,04% toko online masih terpusat di Jawa.</description>
+    </item>
+    <item>
+      <title>Pesan Makan Online vs Masak: &quot;Ongkos Malas Masak&quot; di RI</title>
+      <link>https://databyarc.com/cerita/makan-online-vs-masak/</link>
+      <guid isPermaLink="true">https://databyarc.com/cerita/makan-online-vs-masak/</guid>
+      <pubDate>Sun, 20 Dec 2026 01:15:00 +0000</pubDate>
+      <category>Makan &amp; Dompet</category>
+      <description>Data Momentum Works 2025, Jakpat Mar 2025, dan Susenas BPS Maret 2026: belanja pesan-antar makanan RI #1 Asia Tenggara (US$6,4 miliar) dan 1 dari 3 rupiah uang makan habis buat makanan jadi.</description>
+    </item>
+    <item>
+      <title>Sakit Dikit: Obat Warung Dulu vs Langsung ke Klinik</title>
+      <link>https://databyarc.com/cerita/obat-warung-vs-klinik/</link>
+      <guid isPermaLink="true">https://databyarc.com/cerita/obat-warung-vs-klinik/</guid>
+      <pubDate>Sun, 20 Dec 2026 01:20:00 +0000</pubDate>
+      <category>Kesehatan &amp; Kebiasaan</category>
+      <description>Data BPS 2025-2026, SKI 2023 (rilis BKPK Kemenkes 2024), dan BPJS Kesehatan 2025: 78,43% warga mengobati sendiri saat sakit, 56,9% bermasalah gigi tapi cuma 11,2% ke dokter gigi.</description>
+    </item>
+    <item>
+      <title>Beli Kelas Online Baru Ditonton 10% vs Belajar di YouTube</title>
+      <link>https://databyarc.com/cerita/kelas-online-vs-youtube/</link>
+      <guid isPermaLink="true">https://databyarc.com/cerita/kelas-online-vs-youtube/</guid>
+      <pubDate>Sun, 20 Dec 2026 01:25:00 +0000</pubDate>
+      <category>Belajar &amp; Karier</category>
+      <description>Data Indonesia (WEF 2025, DataReportal 2027, We Are Social 2026) dipisah tegas dari data global MOOC (MIT/HarvardX, IRRODL 2015, Coursera 2025): seberapa sering kelas berbayar benar-benar ditamatkan?</description>
+    </item>
+    <item>
+      <title>Langganan &quot;Cuma Rp30 Ribuan&quot;: Ringan di Awal, Menumpuk Setahun</title>
+      <link>https://databyarc.com/cerita/langganan-digital/</link>
+      <guid isPermaLink="true">https://databyarc.com/cerita/langganan-digital/</guid>
+      <pubDate>Sun, 20 Dec 2026 01:30:00 +0000</pubDate>
+      <category>Dompet Digital</category>
+      <description>Data We Are Social Q2 2025, Jakpat 2026, dan APJII 2026: 67% pengguna internet RI rutin beli konten digital tiap bulan, padahal streaming TV cuma 3 jam 56 menit/pekan dan 87,8% bayar kuota &lt;=Rp100rb.</description>
+    </item>
+    <item>
+      <title>Kerja dari Kafe (WFC) vs Rumah: Biaya Sebulan Ngafe</title>
+      <link>https://databyarc.com/cerita/wfc-kafe/</link>
+      <guid isPermaLink="true">https://databyarc.com/cerita/wfc-kafe/</guid>
+      <pubDate>Sun, 20 Dec 2026 01:35:00 +0000</pubDate>
+      <category>Kerja &amp; Kafe</category>
+      <description>Data KedaiKOPI 2025, GoodStats 2024, Jakpat 2024-2025, dan World Coffee Portal 2026: 49,1% kelas menengah nongkrong kafe sebagai self-reward, sementara simulasi [Ilustrasi] WFC 3x/minggu tembus Rp1,02 juta/bulan.</description>
+    </item>
+    <item>
+      <title>Skincare 3 Langkah vs 7 Langkah: Pasar Rp42,9 Triliun</title>
+      <link>https://databyarc.com/cerita/skincare-3-vs-7/</link>
+      <guid isPermaLink="true">https://databyarc.com/cerita/skincare-3-vs-7/</guid>
+      <pubDate>Sun, 20 Dec 2026 01:40:00 +0000</pubDate>
+      <category>Perawatan &amp; Dompet</category>
+      <description>Data Compas Sem I 2026, BPOM 2026, dan ZAP Beauty Index 2024: belanja perawatan diri di 4 marketplace tembus Rp42,9 triliun (48,53% belanja harian) dan 71,4% perempuan belanja &gt;Rp300rb/bulan.</description>
     </item>
   </channel>
 </rss>
