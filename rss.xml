@@ -6,7 +6,7 @@
     <atom:link href="https://databyarc.com/rss.xml" rel="self" type="application/rss+xml"/>
     <description>Hal sepele sehari-hari di Indonesia, dijawab pakai data resmi. Ringkas, netral, dan lengkap dengan tautan sumber resmi.</description>
     <language>id</language>
-    <lastBuildDate>Wed, 23 Dec 2026 13:25:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 06:00:00 +0700</lastBuildDate>
     <item>
       <title>Jajan Rp5.000 Scan QRIS: 802 Kali per Detik</title>
       <link>https://databyarc.com/cerita/qris-vs-tunai/</link>
@@ -110,6 +110,30 @@
       <pubDate>Sun, 20 Dec 2026 01:40:00 +0000</pubDate>
       <category>Perawatan &amp; Dompet</category>
       <description>Data Compas Sem I 2026, BPOM 2026, dan ZAP Beauty Index 2024: belanja perawatan diri di 4 marketplace tembus Rp42,9 triliun (48,53% belanja harian) dan 71,4% perempuan belanja &gt;Rp300rb/bulan.</description>
+    </item>
+    <item>
+      <title>UMP 2027 vs Biaya Hidup: DKI Rp6,14 Juta, 2,3x Jawa Tengah</title>
+      <link>https://databyarc.com/cerita/ump-2027-vs-biaya-hidup/</link>
+      <guid isPermaLink="true">https://databyarc.com/cerita/ump-2027-vs-biaya-hidup/</guid>
+      <pubDate>Sun, 27 Dec 2026 06:00:00 +0700</pubDate>
+      <category>Gaji &amp; Biaya Hidup</category>
+      <description>UMP 2027 berlaku 1 Jan 2027: DKI Rp6.136.941 (+7,1%), Jabar Rp3.000.000 (+29,44%), Jateng Rp2.655.454 (+14,10%). Disandingkan biaya hidup Susenas BPS Maret 2026 dan BI-Rate 6,25%.</description>
+    </item>
+    <item>
+      <title>Pinjol Melambat, Tapi Kredit Macet TWP90 Lompat 2x Jelang Nataru</title>
+      <link>https://databyarc.com/cerita/pinjol-macet-nataru/</link>
+      <guid isPermaLink="true">https://databyarc.com/cerita/pinjol-macet-nataru/</guid>
+      <pubDate>Sun, 27 Dec 2026 06:05:00 +0700</pubDate>
+      <category>Pinjol &amp; Cicilan</category>
+      <description>Data OJK Okt 2026: pinjol melambat ke +14,25% (Rp106,16 T), namun TWP90 naik 2,15x dari 2,76% ke 5,93%. Disandingkan paylater bank Rp32,13 T, multifinance Rp13,64 T, BI dan LPS.</description>
+    </item>
+    <item>
+      <title>Pengangguran Turun, Tapi Pekerja Kurang Jam Kerja Naik ke 12,84 Juta</title>
+      <link>https://databyarc.com/cerita/kerja-tapi-kurang-jam/</link>
+      <guid isPermaLink="true">https://databyarc.com/cerita/kerja-tapi-kurang-jam/</guid>
+      <pubDate>Sun, 27 Dec 2026 06:10:00 +0700</pubDate>
+      <category>Kerja &amp; Upah</category>
+      <description>Data BPS Sakernas Ags 2026: TPT turun ke 4,75% (7,38 juta), namun setengah menganggur naik ke 8,68% (12,84 juta), 71,5% tambahan bersih di informal, dan upah buruh +2,7% di bawah inflasi 3,19%.</description>
     </item>
   </channel>
 </rss>
