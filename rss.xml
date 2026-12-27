@@ -4,16 +4,16 @@
     <title>Data by Arc</title>
     <link>https://databyarc.com/</link>
     <atom:link href="https://databyarc.com/rss.xml" rel="self" type="application/rss+xml"/>
-    <description>Hal sepele sehari-hari di Indonesia, dijawab pakai data resmi. Ringkas, netral, dan lengkap dengan tautan sumber resmi.</description>
+    <description>Bocor halus gajian, UMP 2027, pinjol, sampai harga pangan: 17 bedah data visual Indonesia yang ringkas, netral, dan lengkap tautan sumber resmi.</description>
     <language>id</language>
-    <lastBuildDate>Sun, 27 Dec 2026 06:00:00 +0700</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 00:45:00 +0700</lastBuildDate>
     <item>
       <title>Jajan Rp5.000 Scan QRIS: 802 Kali per Detik</title>
       <link>https://databyarc.com/cerita/qris-vs-tunai/</link>
       <guid isPermaLink="true">https://databyarc.com/cerita/qris-vs-tunai/</guid>
       <pubDate>Mon, 14 Dec 2026 04:00:00 +0000</pubDate>
       <category>Dompet &amp; QRIS</category>
-      <description>Data resmi Bank Indonesia Semester I hingga Oktober 2026: 12,55 miliar transaksi QRIS (802 kali per detik), rata-rata Rp47.864 per scan, 71,91 juta pengguna, dan aturan MDR 0%.</description>
+      <description>QRIS ditembak 802 kali per detik dengan rata-rata cuma Rp47.864 per scan. Kapan usaha mikro bebas potongan MDR 0%, dan kenapa tunai masih bertahan?</description>
     </item>
     <item>
       <title>Kopi Susu Kedai vs Kopi Sachet</title>
@@ -21,7 +21,7 @@
       <guid isPermaLink="true">https://databyarc.com/cerita/kopi-susu-vs-sachet/</guid>
       <pubDate>Mon, 14 Dec 2026 04:05:00 +0000</pubDate>
       <category>Kopi &amp; Jajan</category>
-      <description>Survei Jakpat 2025 mencatat 53% publik RI memilih kopi susu instan vs 28% kedai. Namun data USDA FAS Mei 2026 menunjukkan 68% bobot biji kopi domestik (288.600 ton) adalah kopi sangrai.</description>
+      <description>53% orang RI pilih kopi susu instan vs 28% kedai, tapi 68% bobot biji kopi kita justru sangrai. Cek data 288.600 ton kopi dan jam ngopi Gen Z.</description>
     </item>
     <item>
       <title>Mie Instan RI di Papan Atas Konsumsi Dunia</title>
@@ -29,7 +29,7 @@
       <guid isPermaLink="true">https://databyarc.com/cerita/mie-instan-indonesia/</guid>
       <pubDate>Mon, 14 Dec 2026 04:10:00 +0000</pubDate>
       <category>Mie &amp; Pangan</category>
-      <description>Data resmi WINA 2025 dan BPS 2026: Indonesia pemakan mie instan #2 dunia (14,54 miliar porsi atau 461 bungkus per detik), sementara produksi beras justru naik +13,29% ke 34,69 juta ton.</description>
+      <description>Indonesia menyantap 14,54 miliar porsi mie instan setahun (461 bungkus per detik), tapi produksi beras justru naik 13,29%. Cek datanya di sini.</description>
     </item>
     <item>
       <title>Jalanan vs Layar HP: Hilangnya 10+ Jam Sehari</title>
@@ -37,7 +37,7 @@
       <guid isPermaLink="true">https://databyarc.com/cerita/jalanan-vs-layar-hp/</guid>
       <pubDate>Mon, 14 Dec 2026 04:15:00 +0000</pubDate>
       <category>Waktu &amp; Mobilitas</category>
-      <description>Rata-rata internet RI 7 jam 22 menit/hari (We Are Social 2025) dan 35,5% komuter Jabodetabek menempuh &gt;=1 jam sekali jalan (BPS). Di mana waktu harian kita habis?</description>
+      <description>Warga RI rata-rata online 7 jam 22 menit/hari, sementara 35,5% komuter Jabodetabek habis 1 jam+ di jalan sekali berangkat. Ke mana waktumu hilang?</description>
     </item>
     <item>
       <title>Peta &quot;Bocor Halus&quot; Pengeluaran Harian RI</title>
@@ -45,7 +45,7 @@
       <guid isPermaLink="true">https://databyarc.com/cerita/bocor-halus-gajian/</guid>
       <pubDate>Mon, 14 Dec 2026 04:20:00 +0000</pubDate>
       <category>Dompet &amp; Gajian</category>
-      <description>Susenas BPS Maret 2026 mencatat pengeluaran RI Rp1.657.281/kapita/bulan: 33,60% uang makan habis untuk jajan siap saji, sementara gap inklusi vs literasi SNLIK 2026 mencapai 24,04 poin.</description>
+      <description>Baru gajian saldo sudah tipis? 33,6% uang makan RI (Rp277rb/bln) habis buat jajan siap saji, plus rokok melampaui beras. Cek peta bocor halus BPS.</description>
     </item>
     <item>
       <title>Gas ke Luar Kota vs Staycation Akhir Tahun</title>
@@ -53,7 +53,7 @@
       <guid isPermaLink="true">https://databyarc.com/cerita/libur-akhir-tahun/</guid>
       <pubDate>Mon, 14 Dec 2026 04:25:00 +0000</pubDate>
       <category>Liburan &amp; Anggaran</category>
-      <description>Data BPS 2025-2026 menunjukkan rata-rata pengeluaran wisnus Rp2,44 juta per perjalanan. Akomodasi (21,43%) dan makan-minum (19,68%) mencapai 41,11%, atau 2,24x ongkos angkutan.</description>
+      <description>Rata-rata liburan dalam negeri tembus Rp2,44 juta per perjalanan. Bukan tiket yang terbesar, tapi hotel dan makan 41,11% (2,24x ongkos jalan).</description>
     </item>
     <item>
       <title>Gratis Ongkir Rp0, tapi Total Belanja Malah Naik?</title>
@@ -61,7 +61,7 @@
       <guid isPermaLink="true">https://databyarc.com/cerita/gratis-ongkir/</guid>
       <pubDate>Sun, 20 Dec 2026 01:10:00 +0000</pubDate>
       <category>Belanja &amp; Ongkir</category>
-      <description>Data Jakpat 2021, Kredivo-KIC 2022-2023, dan BPS 2023: 66% konsumen RI mengejar gratis ongkir, transaksi 12.12 dan 11.11 naik hingga 2x rata-rata harian (2020 hingga 3x), dan 75,04% toko online masih terpusat di Jawa.</description>
+      <description>66% pembeli online mengejar gratis ongkir, tapi belanja tanggal kembar justru melonjak 2-3x lipat dan 75% toko terpusat di Jawa. Ini hitungannya.</description>
     </item>
     <item>
       <title>Pesan Makan Online vs Masak: &quot;Ongkos Malas Masak&quot; di RI</title>
@@ -69,7 +69,7 @@
       <guid isPermaLink="true">https://databyarc.com/cerita/makan-online-vs-masak/</guid>
       <pubDate>Sun, 20 Dec 2026 01:15:00 +0000</pubDate>
       <category>Makan &amp; Dompet</category>
-      <description>Data Momentum Works 2025, Jakpat Mar 2025, dan Susenas BPS Maret 2026: belanja pesan-antar makanan RI #1 Asia Tenggara (US$6,4 miliar) dan 1 dari 3 rupiah uang makan habis buat makanan jadi.</description>
+      <description>1 dari 3 rupiah uang makan RI habis buat makanan jadi, dan belanja pesan-antar kita US$6,4 miliar (#1 Asia Tenggara). Cek ongkos malas masak BPS.</description>
     </item>
     <item>
       <title>Sakit Dikit: Obat Warung Dulu vs Langsung ke Klinik</title>
@@ -77,7 +77,7 @@
       <guid isPermaLink="true">https://databyarc.com/cerita/obat-warung-vs-klinik/</guid>
       <pubDate>Sun, 20 Dec 2026 01:20:00 +0000</pubDate>
       <category>Kesehatan &amp; Kebiasaan</category>
-      <description>Data BPS 2025-2026, SKI 2023 (rilis BKPK Kemenkes 2024), dan BPJS Kesehatan 2025: 78,43% warga mengobati sendiri saat sakit, 56,9% bermasalah gigi tapi cuma 11,2% ke dokter gigi.</description>
+      <description>Hampir 4 dari 5 warga RI (78,43%) mengobati sendiri saat sakit, dan cuma 11,2% yang ke dokter saat sakit gigi. Kenapa kita sering menunda klinik?</description>
     </item>
     <item>
       <title>Beli Kelas Online Baru Ditonton 10% vs Belajar di YouTube</title>
@@ -85,7 +85,7 @@
       <guid isPermaLink="true">https://databyarc.com/cerita/kelas-online-vs-youtube/</guid>
       <pubDate>Sun, 20 Dec 2026 01:25:00 +0000</pubDate>
       <category>Belajar &amp; Karier</category>
-      <description>Data Indonesia (WEF 2025, DataReportal 2027, We Are Social 2026) dipisah tegas dari data global MOOC (MIT/HarvardX, IRRODL 2015, Coursera 2025): seberapa sering kelas berbayar benar-benar ditamatkan?</description>
+      <description>Beli kursus mahal tapi baru ditonton 10%? Riset global mencatat median tamat kelas terbuka cuma 12,6%, sementara 155 juta warga RI belajar di YouTube.</description>
     </item>
     <item>
       <title>Langganan &quot;Cuma Rp30 Ribuan&quot;: Ringan di Awal, Menumpuk Setahun</title>
@@ -93,7 +93,7 @@
       <guid isPermaLink="true">https://databyarc.com/cerita/langganan-digital/</guid>
       <pubDate>Sun, 20 Dec 2026 01:30:00 +0000</pubDate>
       <category>Dompet Digital</category>
-      <description>Data We Are Social Q2 2025, Jakpat 2026, dan APJII 2026: 67% pengguna internet RI rutin beli konten digital tiap bulan, padahal streaming TV cuma 3 jam 56 menit/pekan dan 87,8% bayar kuota &lt;=Rp100rb.</description>
+      <description>67% pengguna internet RI rutin bayar konten digital tiap bulan, padahal streaming TV rata-rata cuma 3 jam 56 menit/pekan. Cek kebocoran langgananmu.</description>
     </item>
     <item>
       <title>Kerja dari Kafe (WFC) vs Rumah: Biaya Sebulan Ngafe</title>
@@ -101,7 +101,7 @@
       <guid isPermaLink="true">https://databyarc.com/cerita/wfc-kafe/</guid>
       <pubDate>Sun, 20 Dec 2026 01:35:00 +0000</pubDate>
       <category>Kerja &amp; Kafe</category>
-      <description>Data KedaiKOPI 2025, GoodStats 2024, Jakpat 2024-2025, dan World Coffee Portal 2026: 49,1% kelas menengah nongkrong kafe sebagai self-reward, sementara simulasi [Ilustrasi] WFC 3x/minggu tembus Rp1,02 juta/bulan.</description>
+      <description>Niat pindah kerja 2 jam di kafe, tapi simulasi WFC 3x seminggu tembus Rp1,02 juta/bulan. 49,1% kelas menengah mengaku ngafe demi self-reward.</description>
     </item>
     <item>
       <title>Skincare 3 Langkah vs 7 Langkah: Pasar Rp42,9 Triliun</title>
@@ -109,7 +109,7 @@
       <guid isPermaLink="true">https://databyarc.com/cerita/skincare-3-vs-7/</guid>
       <pubDate>Sun, 20 Dec 2026 01:40:00 +0000</pubDate>
       <category>Perawatan &amp; Dompet</category>
-      <description>Data Compas Sem I 2026, BPOM 2026, dan ZAP Beauty Index 2024: belanja perawatan diri di 4 marketplace tembus Rp42,9 triliun (48,53% belanja harian) dan 71,4% perempuan belanja &gt;Rp300rb/bulan.</description>
+      <description>71,4% perempuan RI belanja skincare di atas Rp300rb/bulan dan pasar marketplace tembus Rp42,9 triliun. Simak data 354.000+ produk BPOM vs kebutuhanmu.</description>
     </item>
     <item>
       <title>UMP 2027 vs Biaya Hidup: DKI Rp6,14 Juta, 2,3x Jawa Tengah</title>
@@ -117,7 +117,7 @@
       <guid isPermaLink="true">https://databyarc.com/cerita/ump-2027-vs-biaya-hidup/</guid>
       <pubDate>Sun, 27 Dec 2026 06:00:00 +0700</pubDate>
       <category>Gaji &amp; Biaya Hidup</category>
-      <description>UMP 2027 berlaku 1 Jan 2027: DKI Rp6.136.941 (+7,1%), Jabar Rp3.000.000 (+29,44%), Jateng Rp2.655.454 (+14,10%). Disandingkan biaya hidup Susenas BPS Maret 2026 dan BI-Rate 6,25%.</description>
+      <description>UMP DKI 2027 naik ke Rp6,14 juta (2,3x Jateng), tapi biaya hidup 1 kapita DKI sudah Rp3,08 juta/bln. Lega untuk lajang, cukup buat keluarga? Cek datanya.</description>
     </item>
     <item>
       <title>Pinjol Melambat, Tapi Kredit Macet TWP90 Lompat 2x Jelang Nataru</title>
@@ -125,7 +125,7 @@
       <guid isPermaLink="true">https://databyarc.com/cerita/pinjol-macet-nataru/</guid>
       <pubDate>Sun, 27 Dec 2026 06:05:00 +0700</pubDate>
       <category>Pinjol &amp; Cicilan</category>
-      <description>Data OJK Okt 2026: pinjol melambat ke +14,25% (Rp106,16 T), namun TWP90 naik 2,15x dari 2,76% ke 5,93%. Disandingkan paylater bank Rp32,13 T, multifinance Rp13,64 T, BI dan LPS.</description>
+      <description>Penyaluran pinjol melambat ke Rp106,16 T, tapi porsi macet TWP90 lompat 2,15x dari 2,76% ke 5,93%. Cek data OJK, paylater Rp45,77 T, BI, dan LPS.</description>
     </item>
     <item>
       <title>Pengangguran Turun, Tapi Pekerja Kurang Jam Kerja Naik ke 12,84 Juta</title>
@@ -133,7 +133,15 @@
       <guid isPermaLink="true">https://databyarc.com/cerita/kerja-tapi-kurang-jam/</guid>
       <pubDate>Sun, 27 Dec 2026 06:10:00 +0700</pubDate>
       <category>Kerja &amp; Upah</category>
-      <description>Data BPS Sakernas Ags 2026: TPT turun ke 4,75% (7,38 juta), namun setengah menganggur naik ke 8,68% (12,84 juta), 71,5% tambahan bersih di informal, dan upah buruh +2,7% di bawah inflasi 3,19%.</description>
+      <description>Pengangguran turun ke 4,75%, tapi pekerja kurang jam kerja naik ke 12,84 juta, 71,5% pekerjaan baru informal, dan upah buruh kalah dari inflasi 3,19%.</description>
+    </item>
+    <item>
+      <title>Aturan Karantina Tidak Efisien dan Harga Pangan: Apa Kata Data Bank Dunia?</title>
+      <link>https://databyarc.com/cerita/karantina-harga-pangan/</link>
+      <guid isPermaLink="true">https://databyarc.com/cerita/karantina-harga-pangan/</guid>
+      <pubDate>Mon, 28 Dec 2026 00:45:00 +0700</pubDate>
+      <category>Pangan &amp; Kebijakan</category>
+      <description>49,8% pengeluaran warga RI (Rp825rb/bln) habis untuk makan. Bank Dunia catat aturan karantina tak efisien berkaitan dengan harga pangan ~19% lebih tinggi.</description>
     </item>
   </channel>
 </rss>
